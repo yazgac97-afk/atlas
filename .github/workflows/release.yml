@@ -1,0 +1,28 @@
+name: Release (hazır APK)
+
+# dist/ klasörüne imzalı APK gönderildiğinde onu Release olarak yayınlar.
+on:
+  push:
+    branches: [main]
+    paths: ["dist/BedenDiliAtlasi.apk", "dist/SURUM"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  yayinla:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Release oluştur
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="v$(cat dist/SURUM)"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" dist/BedenDiliAtlasi.apk --clobber
+          else
+            gh release create "$TAG" dist/BedenDiliAtlasi.apk --title "Beden Dili Atlası $(cat dist/SURUM)" \
+              --notes "Telefonda bu sayfadan BedenDiliAtlasi.apk dosyasını indirip aç. Aynı imzayla güncellendiği için eski sürümün üstüne kurulur, ilerlemen korunur." --latest
+          fi
