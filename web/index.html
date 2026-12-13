@@ -130,6 +130,43 @@ body:not(.dock) .ai.open{position:fixed;inset:0;z-index:40;height:100%;border:0;
 .modal .bd{padding:12px;display:grid;gap:10px}
 .modal label{font:700 12px "Roboto Condensed",sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--mut)}
 .modal input,.modal select{width:100%;font:15px Roboto,sans-serif;background:var(--cell);color:var(--ink);border:1px solid var(--line);border-radius:2px;padding:10px;min-height:42px}
+/* ---------- öğren ---------- */
+.ol{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:10px;align-items:start}
+.ol .idx{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto}
+.ol .idx a{display:grid;grid-template-columns:22px minmax(0,1fr);gap:8px;align-items:start;padding:8px 10px;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:13.5px;line-height:1.35;background:var(--cell)}
+.ol .idx a:hover{background:var(--sel)}
+.ol .idx a.ust{display:block;font-weight:700}
+.ol .idx a.on{background:var(--sel);box-shadow:inset 3px 0 0 var(--ac)}
+.ol .idx .ck{width:18px;height:18px;border:1px solid var(--line);display:grid;place-items:center;font:700 11px "Roboto Condensed",sans-serif;color:var(--mut2);border-radius:2px;margin-top:1px}
+.ol .idx a.ok .ck{background:var(--bid);border-color:var(--bid);color:#fff}
+.les{padding:14px 18px 16px}
+.les .path{font:700 11px "Roboto Condensed",sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--ac)}
+.les h2{font:700 24px/1.2 "Roboto Condensed","sans-serif-condensed",sans-serif;margin:6px 0 12px}
+.les .tx p{font-size:16.5px;line-height:1.72;margin:0 0 12px;max-width:76ch}
+.les .pts{border:1px solid var(--line);border-left:3px solid var(--ac);background:var(--cell);padding:10px 14px;margin:6px 0 14px;max-width:76ch}
+.les .pts b{font:700 12px "Roboto Condensed",sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--mut)}
+.les .pts ul{margin:6px 0 0;padding-left:20px}.les .pts li{margin:3px 0}
+.les .pics{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px;margin:4px 0 14px}
+.les .pics figure{margin:0;border:1px solid var(--line);background:var(--img);cursor:zoom-in}
+.les .pics img{display:block;width:100%;height:220px;object-fit:contain;background:var(--img)}
+.les .pics figcaption{background:var(--cell);color:var(--mut);font-size:13px;line-height:1.4;padding:7px 9px;border-top:1px solid var(--line);cursor:default}
+.les .pics figcaption b{color:var(--ink);font-weight:500}
+.les .orj p{font-size:14.5px;line-height:1.6;color:var(--mut);white-space:pre-line;max-width:80ch}
+.les .orj h4{font:700 12px "Roboto Condensed",sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--mut2);margin:12px 0 4px}
+.les .lnav{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+.les .lnav .gap{flex:1}
+.mods{display:grid;gap:10px}
+.mod .bd{padding:10px 12px}
+.mod .oz{color:var(--mut);font-size:14.5px;margin:0 0 8px;max-width:90ch}
+.mod table{width:100%;border-collapse:collapse}
+.mod td{padding:7px 8px;border-bottom:1px solid var(--line);background:var(--cell);font-size:14px;cursor:pointer}
+.mod tr:hover td{background:var(--sel)}
+.mod td.n{width:34px;text-align:center;font:700 12px "Roboto Condensed",sans-serif;color:var(--mut2)}
+.mod tr.ok td.n{color:var(--bid)}
+.otest .opt.ok,.otest .opt.no{opacity:1}
+.puf{margin:0;padding:10px 14px 10px 30px;background:var(--cell);border-bottom:1px solid var(--line)}.puf li{margin:4px 0}
+.blu{color:var(--bid)}
+@media(max-width:860px){.ol{grid-template-columns:1fr}.ol .idx{position:static;max-height:none}.ol .idx.kapali a:not(.on){display:none}.les{padding:12px}.les h2{font-size:21px}.les .tx p{font-size:16px}.les .pics{grid-template-columns:1fr 1fr}.les .pics img{height:150px}}
 @media(max-width:1199px){body.dock .shell{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:860px){.home{grid-template-columns:1fr}.fig{order:2;max-width:420px;margin:0 auto;width:100%}.quiz{grid-template-columns:1fr}.pic{min-height:0}.pic img{max-height:46vh}.hide-s{display:none}}
 @media(max-width:600px){.bar{position:static;gap:4px 8px}.ai{top:0}}
@@ -140,6 +177,7 @@ body:not(.dock) .ai.open{position:fixed;inset:0;z-index:40;height:100%;border:0;
 <header class="bar">
   <div class="brand">Beden Dili <i>Atlası</i></div>
   <nav class="tabs" role="tablist">
+    <button class="tab" id="mO" role="tab">Öğren</button>
     <button class="tab" id="mT" role="tab">Görsel test</button>
     <button class="tab" id="mK" role="tab">Kartlar</button>
     <button class="tab" id="aiBtn">AI koç</button>
@@ -182,6 +220,11 @@ body:not(.dock) .ai.open{position:fixed;inset:0;z-index:40;height:100%;border:0;
         <button class="b pr" id="mixAll">Karışık 20 soru</button>
         <button class="b rd" id="wrongAll">Yanlışlarım</button>
         <button class="b" id="reset">İlerlemeyi sıfırla</button>
+      </div>
+      <div class="acts" id="actO" hidden>
+        <button class="b pr" id="oDevam">Kaldığın yerden devam</button>
+        <button class="b" id="oSira">Sıradaki okunmamış ders</button>
+        <button class="b" id="oReset">Öğrenme ilerlemesini sıfırla</button>
       </div>
       <div class="acts" id="actK" hidden>
         <button class="b pr" id="kAll">Bugünün kartları</button>
@@ -234,6 +277,14 @@ body:not(.dock) .ai.open{position:fixed;inset:0;z-index:40;height:100%;border:0;
     <div style="text-align:center;margin-top:8px"><button class="ib" id="askK">Bu kartı AI'ya sor</button></div>
   </div>
   <div id="kend" class="pnl end" hidden></div>
+</section>
+
+<section id="ov" hidden>
+  <div class="pnl">
+    <div class="st"><span><button class="ib" id="oback">← Harita</button> &nbsp;<b id="ot"></b></span><span id="om"></span></div>
+    <div class="prog"><i id="opg"></i></div>
+  </div>
+  <div id="obody" style="margin-top:10px"></div>
 </section>
 </main>
 
@@ -309,8 +360,9 @@ $('thBtn').onclick=()=>setTheme(document.documentElement.classList.contains('lt'
 
 /* ---------- ana ekran ---------- */
 function renderHome(){
-  const km=MODE==='k';
-  $('mT').classList.toggle('on',!km);$('mK').classList.toggle('on',km);$('actT').hidden=km;$('actK').hidden=!km;
+  const km=MODE==='k',om=MODE==='o';
+  $('mO').classList.toggle('on',om);$('mT').classList.toggle('on',!km&&!om);$('mK').classList.toggle('on',km);$('actT').hidden=km||om;$('actK').hidden=!km;$('actO').hidden=!om;
+  if(om){oHome();return}
   $('wrongAll').textContent=`Yanlışlarım (${wrongN()})`;$('kWrong').textContent=`Bilmediğim kartlar (${kWrongN()})`;
   $('hT').textContent=km?'Kart desteleri':'Görsel test · bölgeler';
   $('hint').textContent=km?'Kartı çevir, ne kadar bildiğini işaretle. Bilmediğin kart oturumda birkaç kart sonra tekrar gelir ve listende kalır; bildiklerin 1, 3, 7, 16, 35 gün aralıkla döner.':'Görselin anlamını tahmin et; cevaptan sonra açıklama, kitap pasajı ve AI derin açıklaması açılır. Yanlışların doğru cevaplayana kadar kayıtlı kalır.';
@@ -336,7 +388,8 @@ function renderHome(){
 function hover(r,on){document.querySelectorAll(`#home [data-r="${r}"]`).forEach(e=>e.classList.toggle('on',on))}
 document.addEventListener('mouseover',e=>{const t=e.target.closest('#home [data-r]');if(t)hover(t.dataset.r,true)});
 document.addEventListener('mouseout',e=>{const t=e.target.closest('#home [data-r]');if(t)hover(t.dataset.r,false)});
-document.addEventListener('click',e=>{const t=e.target.closest('#home [data-r]');if(!t)return;const r=t.dataset.r;if(MODE==='k'){if(KC.n[r])location.hash='k-'+r}else if(COUNT[r])location.hash=r});
+document.addEventListener('click',e=>{const t=e.target.closest('#home [data-r]');if(!t)return;const r=t.dataset.r;if(MODE==='o'){location.hash='o-'+r}else if(MODE==='k'){if(KC.n[r])location.hash='k-'+r}else if(COUNT[r])location.hash=r});
+$('mO').onclick=()=>{MODE='o';ls.set('bd_mode','o');location.hash='';renderHome()};
 $('mT').onclick=()=>{MODE='t';ls.set('bd_mode','t');location.hash='';renderHome()};
 $('mK').onclick=()=>{MODE='k';ls.set('bd_mode','k');location.hash='';renderHome()};
 
@@ -370,7 +423,7 @@ async function start(mode,r,given){
     view('qv');$('qend').hidden=true;$('qbody').hidden=false;show();scrollTo(0,0);
   }catch(e){$('homeMsg').hidden=false;$('homeMsg').style.color='';$('homeMsg').textContent='Veri yüklenemedi. Sayfayı yenileyip tekrar dene.'}
 }
-function view(v){for(const id of ['home','qv','kv'])$(id).hidden=id!==v;updImgChip()}
+function view(v){for(const id of ['home','qv','kv','ov'])$(id).hidden=id!==v;updImgChip()}
 function show(){
   const o=S.list[S.i],q=o.q;S.ans=null;
   $('qm').textContent=`${S.i+1} / ${S.list.length} · doğru ${S.ok}`;
@@ -466,6 +519,142 @@ $('kback').onclick=()=>{location.hash=''};
 $('kAll').onclick=()=>{location.hash='k-all'};$('kWrong').onclick=()=>{location.hash='k-w'};
 $('kReset').onclick=()=>{const b=$('kReset');if(b.dataset.c){K={};ksave();renderHome();b.textContent='Kart ilerlemesini sıfırla';delete b.dataset.c}else{b.dataset.c=1;b.textContent='Emin misin? Tekrar bas'}};
 
+/* ---------- öğren: kitapları bölge bölge ---------- */
+// Serbest: kilit yok. Önerilen sıra kitapların sırasıdır; istediğin bölgeye, modüle ve derse geçebilirsin.
+const OSIRA=['temel','el','tokalasma','yuz','kol','kultur','elyuz','goz','alan','bacak','bas','govde','aynalama','nesne','kur','oturma','sahne','gorgu'];
+let O={};try{O=JSON.parse(ls.get('bd_ogren','{}'))}catch(e){}
+O.ok=O.ok||{};O.t=O.t||{};
+const osave=()=>ls.set('bd_ogren',JSON.stringify(O));
+const loadO=()=>loaded.o||(loaded.o=loadScript('data/ogren.js',()=>window.BDO));
+const loadOG=()=>loaded.og||(loaded.og=loadScript('data/ogren_gorsel.js',()=>window.BDOG));
+let OV=null,OM=null;
+const kitapAd=k=>k==='b'?'Pease':'Etkili Beden Dili';
+async function oVeri(){if(OM)return OM;const d=await loadO();const byR={},byId={};d.m.forEach(m=>{(byR[m.r]=byR[m.r]||[]).push(m);byId[m.id]=m});OM={byR,byId,list:OSIRA.flatMap(r=>byR[r]||[])};return OM}
+const oKey2=(mid,i)=>mid+':'+i;
+const oOkunan=m=>m.d.filter((_,i)=>O.ok[oKey2(m.id,i)]).length;
+function oStats(){if(!OM)return;const topD=OM.list.reduce((a,m)=>a+m.d.length,0),topO=OM.list.reduce((a,m)=>a+oOkunan(m),0),testOk=Object.values(O.t).reduce((a,x)=>a+(x.ok||0),0);
+  $('stats').innerHTML=[['Bölge',OSIRA.filter(r=>OM.byR[r]).length],['Modül',OM.list.length],['Ders',topD],['Okunan',topO],['Kalan',topD-topO],['Mini test doğru',testOk]].map(([a,b],i)=>`<div><small>${a}</small><b class="${i===3?'blu':''}">${b}</b></div>`).join('')}
+function oSiradaki(){if(!OM)return null;for(const m of OM.list)for(let i=0;i<m.d.length;i++)if(!O.ok[oKey2(m.id,i)])return [m.id,i];return null}
+function oParag(t){const c=t.match(/[^.!?…]+[.!?…]+["”’)]*\s*|[^.!?…]+$/g)||[t];const out=[];let p='';c.forEach(x=>{p+=x;if(p.length>320){out.push(p.trim());p=''}});if(p.trim())out.push(p.trim());return out}
+async function oHome(){
+  $('hT').textContent='Öğren · bölge bölge';$('hS').textContent='';
+  $('hint').textContent='İki kitabın tamamı bölgelere ayrılmış derslerde: önce Pease, sonra Etkili Beden Dili. Sıra öneri, zorunlu değil: haritadan ya da listeden istediğin bölgeye geç. Okuduğun ders işaretlenir; her modülün sonunda püf noktaları ve kendini deneme soruları var.';
+  $('gh').innerHTML='<tr><th>#</th><th>Bölge</th><th>Modül</th><th>Ders</th><th>Okunan</th><th class="hide-s">Kalan</th></tr>';
+  $('gb').innerHTML='<tr><td colspan="6" style="text-align:left">Dersler yükleniyor…</td></tr>';
+  $('pins').innerHTML=Object.entries(PINS).map(([r,[x,y]])=>`<g class="pin" data-r="${r}"><circle cx="${x}" cy="${y}" r="14"/><text x="${x}" y="${y}">${OSIRA.indexOf(r)+1}</text></g>`).join('');
+  let M;try{M=await oVeri()}catch(e){$('gb').innerHTML='<tr><td colspan="6" style="text-align:left">Dersler yüklenemedi. Sayfayı yenileyip tekrar dene.</td></tr>';return}
+  if(MODE!=='o'||$('home').hidden)return;
+  let topD=0,topO=0;
+  const rows=OSIRA.map((r,i)=>{const ms=M.byR[r]||[];if(!ms.length)return '';const n=ms.reduce((a,m)=>a+m.d.length,0),o=ms.reduce((a,m)=>a+oOkunan(m),0);topD+=n;topO+=o;
+    return `<tr class="row" data-r="${r}"><td><span class="num">${i+1}</span></td><td><span class="nm">${esc(rname(r))}</span><span class="ds">${esc(R[num(r)-1][2])}</span></td><td>${ms.length}</td><td>${n}</td><td><span class="mini"><i style="width:${Math.round(o/n*100)}%"></i></span> ${o}</td><td class="hide-s ${n-o?'':'blu'}">${n-o?n-o:'✓'}</td></tr>`}).join('');
+  $('gb').innerHTML=`<tr class="grp"><td colspan="6">Önerilen sıra · serbest, istediğin bölgeden başla</td></tr>`+rows;
+  $('hS').textContent=`${M.list.length} modül · ${topD} ders`;
+  oStats();
+  const s=oSiradaki();$('oSira').disabled=!s;$('oDevam').textContent=O.son?'Kaldığın yerden devam':'Baştan başla';
+}
+$('oDevam').onclick=async()=>{await oVeri();const k=O.son||'';const [mid,i]=k.split(':');if(mid&&OM.byId[mid])location.hash=`o-${mid}-${i}`;else{const s=oSiradaki()||[OM.list[0].id,0];location.hash=`o-${s[0]}-${s[1]}`}};
+$('oSira').onclick=async()=>{await oVeri();const s=oSiradaki();if(s)location.hash=`o-${s[0]}-${s[1]}`};
+$('oReset').onclick=()=>{const b=$('oReset');if(b.dataset.c){O={ok:{},t:{}};osave();renderHome();b.textContent='Öğrenme ilerlemesini sıfırla';delete b.dataset.c}else{b.dataset.c=1;b.textContent='Emin misin? Tekrar bas'}};
+async function oRoute(h){
+  view('ov');$('obody').innerHTML='<div class="pnl" style="padding:14px">Yükleniyor…</div>';
+  let M;try{M=await oVeri()}catch(e){$('obody').innerHTML='<div class="pnl" style="padding:14px">Dersler yüklenemedi. Sayfayı yenileyip tekrar dene.</div>';return}
+  const p=h.split('-');
+  oStats();
+  if(M.byR[p[0]]&&p.length===1)return oBolge(p[0]);
+  const m=M.byId[p[0]];if(!m){location.hash='';return}
+  if(p[1]==='t')return oTest(m);
+  oDers(m,Math.max(0,Math.min(m.d.length-1,+p[1]||0)));
+}
+function oBolge(r){
+  const ms=OM.byR[r],n=ms.reduce((a,m)=>a+m.d.length,0),o=ms.reduce((a,m)=>a+oOkunan(m),0),ix=OSIRA.indexOf(r);
+  OV={tur:'bolge',r};
+  $('ot').textContent=`${ix+1}. ${rname(r)}`;$('om').textContent=`${o} / ${n} ders okundu`;$('opg').style.width=(o/n*100)+'%';
+  const sonraki=OSIRA[ix+1]&&OM.byR[OSIRA[ix+1]]?OSIRA[ix+1]:null;
+  $('obody').innerHTML=`<div class="mods">${ms.map(m=>{const ok=oOkunan(m),t=O.t[m.id];const ilk=m.d.findIndex((_,i)=>!O.ok[oKey2(m.id,i)]);
+    return `<div class="pnl mod"><div class="st"><span>${kitapAd(m.k)} · ${esc(m.bl)}</span><span>${ok} / ${m.d.length}</span></div><div class="bd">
+      <h3 class="cn" style="margin:2px 0 4px;font-size:19px">${esc(m.t)}</h3>${m.alt?`<div class="ds" style="color:var(--mut2);font-size:13px;margin-bottom:6px">${esc(m.alt)}</div>`:''}<p class="oz">${esc(m.oz)}</p>
+      <table>${m.d.map((d,i)=>`<tr class="${O.ok[oKey2(m.id,i)]?'ok':''}" data-go="o-${m.id}-${i}"><td class="n">${O.ok[oKey2(m.id,i)]?'✓':i+1}</td><td>${esc(d.t)}</td></tr>`).join('')}
+      <tr data-go="o-${m.id}-t"><td class="n">★</td><td><b>Püf noktaları ve kendini dene</b> · ${m.sn.length+Math.min(8,m.q.length)} soru${t?` · son: ${t.ok}/${t.n}`:''}</td></tr></table>
+      <div class="nav" style="padding:10px 0 0"><button class="b pr" data-go="o-${m.id}-${ilk<0?0:ilk}">${ok===0?'Başla':ilk<0?'Baştan oku':'Devam et'}</button></div></div></div>`}).join('')}</div>
+    <div class="pnl" style="margin-top:10px"><div class="nav" style="padding:10px">${COUNT[r]?`<button class="b" data-go="${r}">Bu bölgenin görsel testi</button>`:''}${KC.n[r]?`<button class="b" data-go="k-${r}">Bu bölgenin kartları</button>`:''}${sonraki?`<button class="b" data-go="o-${sonraki}">Önerilen sonraki bölge: ${esc(rname(sonraki))} →</button>`:''}</div></div>`;
+  scrollTo(0,0);
+}
+function oDers(m,i){
+  const d=m.d[i],r=m.r,key=oKey2(m.id,i);O.son=key;osave();
+  OV={tur:'ders',m,i};
+  const okN=oOkunan(m);
+  $('ot').textContent=`${OSIRA.indexOf(r)+1}. ${rname(r)} › ${m.t}`;$('om').textContent=`Ders ${i+1} / ${m.d.length}`;$('opg').style.width=((i+1)/m.d.length*100)+'%';
+  const sonrakiH=i<m.d.length-1?`o-${m.id}-${i+1}`:`o-${m.id}-t`;
+  $('obody').innerHTML=`<div class="ol"><nav class="pnl idx kapali" id="oidx" aria-label="Modülün dersleri"><div class="st"><span>${kitapAd(m.k)}</span><button class="ib" id="oidxAc" style="display:none">Tüm dersler</button><span>${okN}/${m.d.length}</span></div>
+      <a href="#o-${r}" class="ust">← ${esc(rname(r))}: tüm modüller</a>
+      ${m.d.map((x,j)=>`<a href="#o-${m.id}-${j}" class="${j===i?'on':''} ${O.ok[oKey2(m.id,j)]?'ok':''}"><span class="ck">${O.ok[oKey2(m.id,j)]?'✓':j+1}</span><span>${esc(x.t)}</span></a>`).join('')}
+      <a href="#o-${m.id}-t"><span class="ck">★</span><span>Püf noktaları ve kendini dene</span></a></nav>
+    <article class="pnl les"><div class="path">${kitapAd(m.k)} · ${esc(m.t)}</div><h2>${esc(d.t)}</h2>
+      <div class="tx">${oParag(d.m).map(x=>`<p>${esc(x)}</p>`).join('')}</div>
+      ${d.n.length?`<div class="pts"><b>Ana noktalar</b><ul>${d.n.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:''}
+      ${d.g.length?`<div class="pics" id="opics">${d.g.map((g,j)=>`<figure data-j="${j}"><img alt="Kitaptaki görsel ${j+1}" loading="lazy"><figcaption>${g[2]?`<b>Kitaba göre:</b> ${esc(g[2])}`:'Kitaptaki görsel · büyütmek için dokun'}</figcaption></figure>`).join('')}</div>`:''}
+      ${d.kp.length||d.s.length?`<details id="oorj"><summary>Kitabın kendi metni (${d.kp.length?'Pease, İngilizce orijinal':'Etkili Beden Dili, sayfa '+d.s.join(', ')})</summary><div class="orj" id="oorjb">Yükleniyor…</div></details>`:''}
+      <div class="lnav">${i>0?`<button class="b" data-go="o-${m.id}-${i-1}">← Önceki</button>`:''}<button class="ib" id="oAsk">Bu dersi AI'ya sor</button><span class="gap"></span>
+        <button class="b" id="oIsaret">${O.ok[key]?'✓ Okundu (geri al)':'Okundu işaretle'}</button>
+        <button class="b pr" id="oNext">${O.ok[key]?'':'Okudum, '}${i<m.d.length-1?'sonraki ders':'kendini dene'} →</button></div>
+    </article></div>`;
+  if(innerWidth<860){const b=$('oidxAc');b.style.display='';b.onclick=()=>{$('oidx').classList.toggle('kapali');b.textContent=$('oidx').classList.contains('kapali')?'Tüm dersler':'Kapat'}}else $('oidx').classList.remove('kapali');
+  $('oIsaret').onclick=()=>{if(O.ok[key])delete O.ok[key];else O.ok[key]=today();osave();oStats();oDers(m,i)};
+  $('oNext').onclick=()=>{if(!O.ok[key]){O.ok[key]=today();osave()}location.hash=sonrakiH};
+  $('oAsk').onclick=()=>{openAI(true);send('Bu dersi bana kısaca, örneklerle anlat ve aklımda kalması için iki soru sor.')};
+  const oj=$('oorj');if(oj)oj.addEventListener('toggle',async()=>{if(!oj.open||oj.dataset.go)return;oj.dataset.go=1;try{const t=await loadText();const ix={};t.e.forEach(e=>{if(e[0]==='pease'||e[0]==='etkili')ix[e[1]]=e});
+    const parca=[...d.kp.map(k=>ix[k]),...d.s.map(n=>ix['s'+n])].filter(Boolean);
+    $('oorjb').innerHTML=parca.length?parca.map(e=>`<h4>${esc(e[2])}</h4><p>${esc(e[3])}</p>`).join(''):'<p>Bu dersin kitap pasajı bulunamadı.</p>'}catch(e){$('oorjb').textContent='Kitap metni yüklenemedi.'}});
+  oResimler(d);
+  scrollTo(0,0);
+}
+async function oResimler(d){
+  for(let j=0;j<d.g.length;j++){const g=d.g[j];try{let src;if(g[0]==='x'){const x=await loadOG();src=x[g[1]]}else{const v=await load(g[0]);src=v.img[g[1]]}
+    const f=document.querySelector(`#opics figure[data-j="${j}"]`);if(!f||!src)continue;const im=f.querySelector('img');im.src=src;im.onclick=()=>openZoom(src)}catch(e){}}
+}
+function oTest(m){
+  const sorular=shuf(m.sn.map(x=>({d:x[0],s:x[1],o:x[2],c:x[3],a:x[4],tur:'Senaryo'}))).concat(shuf(m.q.map(x=>({s:x[0],o:x[1],c:x[2],a:x[3],tur:'Soru'}))).slice(0,8));
+  OV={tur:'test',m,list:sorular,i:0,ok:0,ans:null};
+  $('ot').textContent=`${OSIRA.indexOf(m.r)+1}. ${rname(m.r)} › ${m.t}`;
+  $('obody').innerHTML=`<div class="ol"><div class="pnl"><div class="st"><span>Püf noktaları</span><span>${m.p.length}</span></div><ul class="puf">${m.p.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
+      <div class="nav" style="padding:10px"><button class="b" data-go="o-${m.id}-0">← Derslere dön</button><button class="b" data-go="o-${m.r}">Bölgenin modülleri</button></div></div>
+    <div class="pnl otest"><div class="st"><span>Kendini dene</span><span id="oqm"></span></div><div id="oq"></div></div></div>`;
+  oSoru();scrollTo(0,0);
+}
+function oSoru(){
+  const T=OV,q=T.list[T.i];T.ans=null;
+  $('om').textContent=`${T.i+1} / ${T.list.length} · doğru ${T.ok}`;$('opg').style.width=(T.i/T.list.length*100)+'%';
+  T.ord=shuf(q.o.map((_,i)=>i));
+  $('oq').innerHTML=`<div style="padding:10px 12px">${q.d?`<p class="note" style="padding:0 0 6px"><span class="tag">${q.tur}</span> ${esc(q.d)}</p>`:`<span class="tag">${q.tur}</span>`}<p class="qs" style="margin:6px 0 10px">${esc(q.s)}</p>
+    <div class="opts">${T.ord.map((oi,j)=>`<button class="opt" data-oj="${j}"><span class="k">${j+1}</span><span>${esc(q.o[oi])}</span></button>`).join('')}</div><div id="oqf"></div></div>`;
+  $('oq').querySelectorAll('[data-oj]').forEach(b=>b.onclick=()=>oCevap(+b.dataset.oj));
+}
+function oCevap(j){
+  const T=OV;if(T.tur!=='test'||T.ans!==null)return;const q=T.list[T.i],good=T.ord[j]===q.c;T.ans=j;if(good)T.ok++;
+  $('oq').querySelectorAll('.opt').forEach((b,k)=>{b.disabled=true;if(T.ord[k]===q.c)b.classList.add('ok');else if(k===j)b.classList.add('no')});
+  const son=T.i===T.list.length-1;
+  $('oqf').innerHTML=`<div class="fb" style="margin:10px 0 0"><div class="v ${good?'ok':'no'}">${good?'Doğru':'Yanlış · doğru cevap: '+esc(q.o[q.c])}</div>${q.a?`<p>${esc(q.a)}</p>`:''}</div><div class="nav" style="padding:10px 0 0"><button class="b pr" id="oqn">${son?'Sonuç':'Sonraki'} →</button></div>`;
+  $('om').textContent=`${T.i+1} / ${T.list.length} · doğru ${T.ok}`;
+  $('oqn').onclick=oSoruIleri;$('oqn').focus({preventScroll:true});
+}
+function oSoruIleri(){const T=OV;if(T.i<T.list.length-1){T.i++;oSoru()}else{
+  O.t[T.m.id]={ok:T.ok,n:T.list.length,g:today()};osave();oStats();$('opg').style.width='100%';
+  const ix=OM.list.findIndex(x=>x.id===T.m.id),sm=OM.list[ix+1];
+  $('oq').innerHTML=`<div class="end"><div class="big">${T.ok} / ${T.list.length}</div><p>${T.ok===T.list.length?'Hepsi doğru.':'Yanlışların açıklamalarıyla birlikte yukarıdaydı; istersen dersleri yeniden oku ya da testi tekrar çöz.'}</p>
+    <div class="nav"><button class="b" id="oqt">Testi tekrar çöz</button>${sm?`<button class="b pr" data-go="o-${sm.id}-0">Sonraki modül: ${esc(sm.t)} →</button>`:''}</div></div>`;
+  $('oqt').onclick=()=>oTest(T.m)}}
+function oKey(e){
+  if(OV.tur==='test'){if(/^[1-4]$/.test(e.key)&&OV.ans===null)oCevap(+e.key-1);else if(e.key==='Enter'&&OV.ans!==null&&document.activeElement.tagName!=='BUTTON')oSoruIleri()}
+  else if(OV.tur==='ders'){if(e.key==='ArrowRight'){$('oNext').click()}else if(e.key==='ArrowLeft'&&OV.i>0){location.hash=`o-${OV.m.id}-${OV.i-1}`}}
+}
+function oContext(){
+  if(OV.tur==='ders'){const d=OV.m.d[OV.i];return `Kullanıcı Öğren modülünde ders okuyor. Bölge: ${rname(OV.m.r)}. Kaynak: ${kitapAd(OV.m.k)} · ${OV.m.t} (${OV.m.bl}). Ders ${OV.i+1}/${OV.m.d.length}: ${d.t}\nDers metni (uygulamanın Türkçe özeti): ${d.m}\nAna noktalar: ${d.n.join(' | ')}`}
+  if(OV.tur==='test'){const q=OV.list[OV.i];return `Kullanıcı ${OV.m.t} modülünün kendini dene sorularını çözüyor.\n${q.d?'Durum: '+q.d+'\n':''}Soru: ${q.s}\nŞıklar: ${q.o.join(' | ')}\n`+(OV.ans!==null?`Doğru cevap: ${q.o[q.c]}. Açıklama: ${q.a}`:'Henüz cevaplamadı: cevabı söyleme, ipucu ver.')}
+  return `Kullanıcı Öğren modülünde ${rname(OV.r)} bölgesinin modül listesine bakıyor.`;
+}
+$('obody').addEventListener('click',e=>{const t=e.target.closest('[data-go]');if(t){e.preventDefault();location.hash=t.dataset.go}});
+$('oback').onclick=()=>{location.hash=''};
+
 /* ---------- büyüteç ---------- */
 function openZoom(src){$('zi').src=src;$('zoom').classList.remove('z2');$('zoom').hidden=false}
 function closeZoom(){$('zoom').hidden=true}
@@ -479,6 +668,7 @@ document.addEventListener('keydown',e=>{
   if(e.key==='Escape'){if(!$('zoom').hidden){closeZoom();return}if(!$('setM').hidden){$('setM').hidden=true;return}}
   const tg=e.target.tagName;if(tg==='TEXTAREA'||tg==='INPUT'||tg==='SELECT'||tg==='SUMMARY')return;
   if(!$('qv').hidden&&S&&!$('qbody').hidden){if(/^[1-4]$/.test(e.key)&&S.ans===null)answer(+e.key-1);else if(e.key==='Enter'&&S.ans!==null&&document.activeElement.tagName!=='BUTTON')next()}
+  else if(!$('ov').hidden&&OV){oKey(e)}
   else if(!$('kv').hidden&&C){if(e.key===' '||e.key==='Enter'){if(document.activeElement&&document.activeElement.tagName==='BUTTON')return;e.preventDefault();flipK()}else if(/^[1-3]$/.test(e.key))rateK(+e.key-1)}
 });
 
@@ -510,7 +700,8 @@ function context(){
   if(!ctxOn)return '(Kullanıcı ekran bağlamını kapattı.)';
   if(!$('qv').hidden&&S&&!$('qbody').hidden){const q=S.list[S.i].q;return `Kullanıcı görsel testte. Bölge: ${rname(S.list[S.i].r)}. Kaynak: ${q.k==='beden'?'Pease':'Etkili Beden Dili'} · ${q.mod}.\nSoru: ${q.s}\nŞıklar: ${q.o.join(' | ')}\n`+(S.ans!==null?`Doğru cevap: ${q.o[q.d]} (kullanıcı ${S.ord[S.ans]===q.d?'doğru':'yanlış'} cevapladı).\nKitaba dayalı açıklama: ${q.a}\nKitap pasajı: ${q.src||'-'}`:'Kullanıcı henüz cevaplamadı: cevabı doğrudan söyleme, ipucu ver; o isterse söyle.')}
   if(!$('kv').hidden&&C&&!C.end){const c=C.list[C.i];return `Kullanıcı bilgi kartı çalışıyor (${c.mod}). Ön yüz: ${c.f}\n`+(C.flipped?`Arka yüz: ${c.b}${c.ex?'\n'+c.ex:''}`:'Kartı henüz çevirmedi: cevabı doğrudan söyleme, ipucu ver; isterse söyle.')}
-  return `Kullanıcı ana ekranda (${MODE==='k'?'kart desteleri':'görsel test bölgeleri'}). Toplam yanlış soru: ${wrongN()}, bilinmeyen kart: ${kWrongN()}.`;
+  if(!$('ov').hidden&&OV)return oContext();
+  return `Kullanıcı ana ekranda (${MODE==='k'?'kart desteleri':MODE==='o'?'öğrenme bölgeleri':'görsel test bölgeleri'}). Toplam yanlış soru: ${wrongN()}, bilinmeyen kart: ${kWrongN()}.`;
 }
 function system(){return `Sen “Beden Dili Atlası” uygulamasının içindeki AI koçsun. Eray'a beden dilini, iki kitaba dayanarak öğretiyorsun: Allan & Barbara Pease, “The Definitive Book of Body Language” (Türkçesi “Beden Dili”) ve “Etkili Beden Dili”.
 Kurallar:
@@ -601,9 +792,10 @@ $('keyDel').onclick=()=>{ls.del('bd_api_key');$('apiKey').value='';whoLine()};
 
 /* ---------- yönlendirme ---------- */
 function route(){const h=location.hash.slice(1);
-  if(COUNT[h]){MODE='t';start('reg',h)}
+  if(h.startsWith('o-')){MODE='o';ls.set('bd_mode','o');oRoute(h.slice(2))}
+  else if(COUNT[h]){MODE='t';start('reg',h)}
   else if(h.startsWith('k-')&&(h==='k-all'||h==='k-w'||KC.n[h.slice(2)])){MODE='k';kstart(h.slice(2))}
-  else{S=null;C=null;view('home');renderHome()}}
+  else{S=null;C=null;OV=null;view('home');renderHome()}}
 addEventListener('hashchange',route);route();whoLine();
 }
 </script>
