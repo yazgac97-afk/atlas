@@ -792,7 +792,7 @@ $('keyDel').onclick=()=>{ls.del('bd_api_key');$('apiKey').value='';whoLine()};
 
 /* ---------- yönlendirme ---------- */
 function route(){const h=location.hash.slice(1);
-  if(h.startsWith('o-')){MODE='o';ls.set('bd_mode','o');oRoute(h.slice(2))}
+  if(h.startsWith('o-')){MODE='o';ls.set('bd_mode','o');$('mO').classList.add('on');$('mT').classList.remove('on');$('mK').classList.remove('on');oRoute(h.slice(2))}
   else if(COUNT[h]){MODE='t';start('reg',h)}
   else if(h.startsWith('k-')&&(h==='k-all'||h==='k-w'||KC.n[h.slice(2)])){MODE='k';kstart(h.slice(2))}
   else{S=null;C=null;OV=null;view('home');renderHome()}}
