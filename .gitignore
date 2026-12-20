@@ -3,3 +3,5 @@ build/
 *.jks
 *.keystore
 __pycache__/
+build_pc/
+dist/*.zip

@@ -1,0 +1,160 @@
+{
+ "gorsel_soru": {
+  "toplam": 838,
+  "bolge": 17,
+  "bolge_bazinda": {
+   "temel": 14,
+   "el": 92,
+   "tokalasma": 60,
+   "yuz": 60,
+   "kol": 51,
+   "kultur": 14,
+   "elyuz": 75,
+   "goz": 55,
+   "alan": 19,
+   "bacak": 78,
+   "bas": 15,
+   "govde": 36,
+   "aynalama": 23,
+   "nesne": 26,
+   "kur": 105,
+   "oturma": 45,
+   "sahne": 70
+  },
+  "tur": {
+   "kitap": 528,
+   "gozlem": 310
+  }
+ },
+ "ogren": {
+  "modul": 71,
+  "pease_modul": 37,
+  "etkili_modul": 34,
+  "ders": 663,
+  "modul_sonu_soru": 2110,
+  "bolge": 18,
+  "bolge_bazinda": {
+   "temel": {
+    "modul": 2,
+    "ders": 20,
+    "soru": 54
+   },
+   "el": {
+    "modul": 7,
+    "ders": 64,
+    "soru": 213
+   },
+   "tokalasma": {
+    "modul": 3,
+    "ders": 30,
+    "soru": 95
+   },
+   "yuz": {
+    "modul": 6,
+    "ders": 56,
+    "soru": 170
+   },
+   "kol": {
+    "modul": 3,
+    "ders": 29,
+    "soru": 87
+   },
+   "kultur": {
+    "modul": 2,
+    "ders": 16,
+    "soru": 56
+   },
+   "elyuz": {
+    "modul": 4,
+    "ders": 40,
+    "soru": 117
+   },
+   "goz": {
+    "modul": 3,
+    "ders": 30,
+    "soru": 87
+   },
+   "alan": {
+    "modul": 3,
+    "ders": 24,
+    "soru": 81
+   },
+   "bacak": {
+    "modul": 5,
+    "ders": 45,
+    "soru": 143
+   },
+   "bas": {
+    "modul": 1,
+    "ders": 9,
+    "soru": 27
+   },
+   "govde": {
+    "modul": 4,
+    "ders": 36,
+    "soru": 123
+   },
+   "aynalama": {
+    "modul": 2,
+    "ders": 19,
+    "soru": 56
+   },
+   "nesne": {
+    "modul": 3,
+    "ders": 27,
+    "soru": 88
+   },
+   "kur": {
+    "modul": 12,
+    "ders": 109,
+    "soru": 369
+   },
+   "oturma": {
+    "modul": 4,
+    "ders": 38,
+    "soru": 123
+   },
+   "sahne": {
+    "modul": 2,
+    "ders": 28,
+    "soru": 65
+   },
+   "gorgu": {
+    "modul": 5,
+    "ders": 43,
+    "soru": 156
+   }
+  }
+ },
+ "kart": {
+  "toplam": 1681,
+  "bolge_bazinda": {
+   "temel": 40,
+   "el": 134,
+   "tokalasma": 68,
+   "yuz": 134,
+   "kol": 78,
+   "kultur": 47,
+   "elyuz": 93,
+   "goz": 77,
+   "alan": 67,
+   "bacak": 118,
+   "bas": 29,
+   "govde": 93,
+   "aynalama": 44,
+   "nesne": 73,
+   "kur": 291,
+   "oturma": 103,
+   "sahne": 52,
+   "gorgu": 140
+  },
+  "gorsel_kart_kaynak": "görsel kartlar 838 görsel sorunun kart biçimidir; ayrı içerik değildir"
+ },
+ "gorgu": {
+  "modul": 5,
+  "ders": 43,
+  "modul_sorusu": 156,
+  "kart": 140,
+  "gorsel_soru": 0
+ }
+}

@@ -1,0 +1,361 @@
+[
+ {
+  "no": "01",
+  "senaryo": "İlk kurulum, anahtar ve ağ yok",
+  "gecti": true,
+  "olcum": {
+   "ilk_derse_eylem": 1,
+   "ilk_ders": "Kapı kapı satıştan beden diline: Pease'in hikâyesi",
+   "anthropic_istegi": 0,
+   "test_olayi": 1,
+   "kart_olayi": 1,
+   "koc_paneli_baglanti_kur": true,
+   "js_hatasi": []
+  },
+  "not": ""
+ },
+ {
+  "no": "02",
+  "senaryo": "Konu eşleşmesi",
+  "gecti": true,
+  "olcum": {
+   "ogren_no": "5",
+   "test_no": "5",
+   "kart_no": "5",
+   "harita_no": "5",
+   "test_baslik": "5. Eller ve avuçlar",
+   "ilgili_ders": "5. Eller ve avuçlar · El ve Baş Parmak Hareketleri",
+   "soruya_don_dugmesi": 1,
+   "ayni_soru_cevapli_dondu": true,
+   "kart_konu": "5. Eller ve avuçlar",
+   "kayit_konulari": {
+    "el": 1
+   }
+  },
+  "not": ""
+ },
+ {
+  "no": "03",
+  "senaryo": "Derin bağlantı",
+  "gecti": true,
+  "olcum": {
+   "412": {
+    "tab": [
+     "mT"
+    ],
+    "serit": false,
+    "baslik": "5. Eller ve avuçlar",
+    "sira": "1/92",
+    "ev": 0
+   },
+   "412_ders": {
+    "tab": [
+     "mO"
+    ],
+    "serit": false,
+    "baslik": "17. Temel kurallar · Sözlerin Ötesindeki Dil",
+    "sira": "1/10",
+    "ev": 0
+   },
+   "884": {
+    "tab": [
+     "mT"
+    ],
+    "serit": false,
+    "baslik": "5. Eller ve avuçlar",
+    "sira": "1/92",
+    "ev": 0
+   },
+   "884_ders": {
+    "tab": [
+     "mO"
+    ],
+    "serit": false,
+    "baslik": "17. Temel kurallar · Sözlerin Ötesindeki Dil",
+    "sira": "1/10",
+    "ev": 0
+   }
+  },
+  "not": ""
+ },
+ {
+  "no": "04",
+  "senaryo": "Kapak ekranı",
+  "gecti": true,
+  "olcum": {
+   "412x915": {
+    "dort_sik_ilk_gorunumde": "20/20",
+    "oturum_cubugu_px": 93,
+    "gorsel_px_son": 270
+   },
+   "360x800": {
+    "dort_sik_ilk_gorunumde": "20/20",
+    "oturum_cubugu_px": 93,
+    "gorsel_px_son": 270
+   },
+   "390x844": {
+    "dort_sik_ilk_gorunumde": "20/20",
+    "oturum_cubugu_px": 93,
+    "gorsel_px_son": 270
+   },
+   "320x640_yazi1": {
+    "yatay_tasma": false,
+    "son_sik_kaydirarak_erisilir": true,
+    "geri_bildirim_alt_cubuk_altinda_kaliyor": false
+   },
+   "412x915_yazi3": {
+    "yatay_tasma": false,
+    "son_sik_kaydirarak_erisilir": true,
+    "geri_bildirim_alt_cubuk_altinda_kaliyor": false
+   },
+   "320x640_yazi3": {
+    "yatay_tasma": false,
+    "son_sik_kaydirarak_erisilir": true,
+    "geri_bildirim_alt_cubuk_altinda_kaliyor": false
+   }
+  },
+  "not": ""
+ },
+ {
+  "no": "05",
+  "senaryo": "Fold geçişi",
+  "gecti": true,
+  "olcum": {
+   "once": {
+    "id": "el|ep052_3_0_0_600_1000|13epgk6",
+    "ord": "3,0,1,2"
+   },
+   "884": {
+    "id": "el|ep052_3_0_0_600_1000|13epgk6",
+    "ord": "3,0,1,2",
+    "ev": 0
+   },
+   "cevap_sonra_412": {
+    "id": "el|ep052_3_0_0_600_1000|13epgk6",
+    "ev": 1,
+    "isaretli": 1,
+    "qbar": true
+   },
+   "yeniden_acilis": {
+    "id": "el|ep052_3_0_0_600_1000|13epgk6",
+    "ev": 1,
+    "isaretli": 1
+   },
+   "koc_taslagi": "taslak deneme"
+  },
+  "not": ""
+ },
+ {
+  "no": "06",
+  "senaryo": "Sınav bütünlüğü",
+  "gecti": true,
+  "olcum": {
+   "sinavda_puf_DOMda": 0,
+   "onizlemede_dogru_cevap": false,
+   "cevapsizken_arac_gonderildi": false,
+   "sistem_isteminde_cevap": false,
+   "koc_kullanilan_deneme_yardimli": 1,
+   "calis_modu_ipucu_yardimli": 1
+  },
+  "not": ""
+ },
+ {
+  "no": "07",
+  "senaryo": "Yanlışın düzelmesi",
+  "gecti": true,
+  "olcum": {
+   "acik_yanlis_once": 1,
+   "acik_yanlis_sonra": 0,
+   "ilk_deneme": 0,
+   "son_durum": 1,
+   "ayni_gun_sonradan_dogru_sayildi": false,
+   "ertesi_gun_bagimsiz_dogru": true,
+   "deneme_sayisi": 3
+  },
+  "not": ""
+ },
+ {
+  "no": "08",
+  "senaryo": "Kart planı",
+  "gecti": true,
+  "olcum": {
+   "birim": {
+    "ilk3": 1,
+    "iki3": 3,
+    "zordu": 1,
+    "bilmiyor": {
+     "b": 0,
+     "d": 0,
+     "w": 1
+    },
+    "son_basamak": {
+     "b": 6,
+     "aralik": 70
+    }
+   },
+   "gece_yarisi_gun_farki": 1,
+   "arka_yuz_tarih_etiketi": "Sonraki: yarın · 21 Ara",
+   "bilmiyordum_sonra_yeniden_konum": 6,
+   "geri_al": {
+    "ids": true,
+    "i": 0,
+    "k": null,
+    "ev": 0
+   },
+   "yeniden_acilis": {
+    "i": 1,
+    "ev": 1
+   },
+   "tek_kart_tur_sayisi": 2,
+   "tek_kart_oturumu_bitti": true
+  },
+  "not": ""
+ },
+ {
+  "no": "09",
+  "senaryo": "Sınır durumları",
+  "gecti": true,
+  "olcum": {
+   "gorgu_gorsel_test_dugmesi": 0,
+   "gorgu_test_satiri": 0,
+   "bos_yanlis_listesi_dugmesi_kapali": true,
+   "modul_testi_soru": 4,
+   "bozuk_veri_mesaji": "Veri yüklenemedi. Sayfayı yenile.",
+   "sonra_baska_konu_calisti": true
+  },
+  "not": ""
+ },
+ {
+  "no": "10",
+  "senaryo": "PC girişi (klavye)",
+  "gecti": true,
+  "olcum": {
+   "1_ile_cevap": 1,
+   "G_buyut": true,
+   "Esc_kapat": true,
+   "N_sonraki": 1,
+   "koca_yazarken_soru_degismedi": {
+    "ev": 1,
+    "i": 1
+   },
+   "CtrlK_arama": true,
+   "gulumseme_sonuc": 80,
+   "ilk_sonuc": "1. Yüz ve gülümseme",
+   "yardim": true,
+   "Bosluk_3_kart": 1,
+   "sag_ok_ders": "#o-bd01-1"
+  },
+  "not": ""
+ },
+ {
+  "no": "11",
+  "senaryo": "Veri taşıma",
+  "gecti": true,
+  "olcum": {
+   "donusturulen_soru": 5,
+   "belirsiz_eski_kayit": 1,
+   "gorsel_kart_tasindi": true,
+   "eski_kayit_silinmedi": true,
+   "tema_korundu": true,
+   "cihaz_anahtari_korundu": true,
+   "dosyada_anahtar_ya_da_sohbet": false,
+   "ikinci_cihaz_benzersiz_soru": "5+1 -> 6",
+   "ilk_onizleme": "Önizleme · 7p2zov8j8 cihazından, 2026-12-20 09:01 (uygulama 1.2, veri sürümü 2)\nEklenecek olay: 1 · zaten var (değişmeyecek): 0\nEski sürümden gelen taban kayıt:",
+   "ayni_dosya_ikinci_kez": "Önizleme · 7p2zov8j8 cihazından, 2026-12-20 09:01 (uygulama 1.2, veri sürümü 2)\n",
+   "bozuk_dosya": "Dosya okunamadı (geçerli JSON değil). Hiçbir şey değişmedi.",
+   "bozuk_sonrasi_olay_degismedi": true,
+   "telefon_anahtari_PCye_gecti": false,
+   "yedek_sayisi": 1
+  },
+  "not": ""
+ },
+ {
+  "no": "12",
+  "senaryo": "Koç ve kaynak (sahte API)",
+  "gecti": true,
+  "olcum": {
+   "panel_acinca_istek": 0,
+   "kitapta_ara_kaynak_basligi_dondu": true,
+   "gorsel_varsayilan_gonderildi": false,
+   "ag_hatasinda_taslak_geri": "ağ hatası denemesi",
+   "yeniden_dene": 1,
+   "durdur": "Durduruldu.",
+   "gec_yanit_baska_soruya_yazildi": false,
+   "anahtarsiz_istek": 0,
+   "anahtarsiz_yerel_arama_sonucu": 5
+  },
+  "not": "Gerçek Anthropic API ile denenmedi."
+ },
+ {
+  "no": "13",
+  "senaryo": "Öğrenme kalitesi (sahne okuma)",
+  "gecti": true,
+  "olcum": {
+   "veri": {
+    "cift": 6,
+    "hata": [],
+    "yeterli_bilgi_yok_dogru": 1,
+    "konular": [
+     "kol",
+     "goz",
+     "yuz",
+     "el",
+     "alan",
+     "oturma"
+    ]
+   },
+   "kol_kaynak_sayisi": 3,
+   "kitabin_kendi_metni": "Pease (orijinal metin) · Rule 3. Read Gestures in Context\n\nRule 3. Read Gestures",
+   "sonuc_ekrani": "GÖZLEM | ✕ yorum seçtin | KAYNAK ANIMSAMA | ✓ doğru | ERKEN HÜKÜMDEN KAÇINMA | 4/4"
+  },
+  "not": ""
+ },
+ {
+  "no": "14",
+  "senaryo": "Erişilebilirlik ve performans",
+  "gecti": true,
+  "olcum": {
+   "kontrast_dk": {
+    "metin_panel": 15.16,
+    "ikincil_hucre": 7.8,
+    "ikincil_panel": 6.38,
+    "vurgu_metin_panel": 9.52,
+    "dogru_metin": 8.41,
+    "yanlis_metin": 7.1,
+    "dugme": 4.6,
+    "dogru_secenek": 4.78,
+    "yanlis_secenek": 5.47,
+    "cizgi_hucre": 1.73,
+    "denetim_siniri": 3.69,
+    "denetim_siniri_panel": 3.02,
+    "odak_hucre": 11.63
+   },
+   "kontrast_lt": {
+    "metin_panel": 14.51,
+    "ikincil_hucre": 8.1,
+    "ikincil_panel": 6.81,
+    "vurgu_metin_panel": 5.35,
+    "dogru_metin": 6.29,
+    "yanlis_metin": 6.76,
+    "dugme": 4.88,
+    "dogru_secenek": 4.78,
+    "yanlis_secenek": 5.47,
+    "cizgi_hucre": 3.15,
+    "denetim_siniri": 4.53,
+    "denetim_siniri_panel": 3.8,
+    "odak_hucre": 6.36
+   },
+   "acilista_yuklenen_veri": [
+    "kimlik.js"
+   ],
+   "etiketsiz_dugme": 0,
+   "gorunur_odak": true,
+   "50_soruda_kalici_hedefe_eklenen_dinleyici": 0,
+   "50_soruda_silinen_dugumlere_eklenen": 50,
+   "50_soruda_olay": 50,
+   "benzersiz_soru": 50,
+   "soru_gecis_ms_ortanca": 11
+  },
+  "not": ""
+ }
+]

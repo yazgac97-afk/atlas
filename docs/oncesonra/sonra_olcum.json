@@ -1,0 +1,142 @@
+{
+ "gorsel_test_kapak_412x915": {
+  "n": 4,
+  "full": 4,
+  "firstTop": 486,
+  "lastBottom": 752,
+  "imgTop": 118,
+  "imgH": 270,
+  "qTop": 402,
+  "overflowX": false,
+  "tabOn": [
+   "mT"
+  ],
+  "ribbon": "",
+  "ribbonVisible": false,
+  "derin_baglanti_ms": 467
+ },
+ "gorsel_test_fold_884x1104": {
+  "n": 4,
+  "full": 4,
+  "firstTop": 286,
+  "lastBottom": 539,
+  "imgTop": 203,
+  "imgH": 363,
+  "qTop": 221,
+  "overflowX": false,
+  "tabOn": [
+   "mT"
+  ],
+  "ribbon": "",
+  "ribbonVisible": false,
+  "derin_baglanti_ms": 442
+ },
+ "gorsel_test_360x800": {
+  "n": 4,
+  "full": 4,
+  "firstTop": 486,
+  "lastBottom": 752,
+  "imgTop": 118,
+  "imgH": 270,
+  "qTop": 402,
+  "overflowX": false,
+  "tabOn": [
+   "mT"
+  ],
+  "ribbon": "",
+  "ribbonVisible": false,
+  "derin_baglanti_ms": 429
+ },
+ "gorsel_test_390x844": {
+  "n": 4,
+  "full": 4,
+  "firstTop": 486,
+  "lastBottom": 752,
+  "imgTop": 118,
+  "imgH": 270,
+  "qTop": 402,
+  "overflowX": false,
+  "tabOn": [
+   "mT"
+  ],
+  "ribbon": "",
+  "ribbonVisible": false,
+  "derin_baglanti_ms": 425
+ },
+ "gorsel_test_320x640": {
+  "n": 4,
+  "full": 4,
+  "firstTop": 356,
+  "lastBottom": 636,
+  "imgTop": 118,
+  "imgH": 140,
+  "qTop": 272,
+  "overflowX": false,
+  "tabOn": [
+   "mT"
+  ],
+  "ribbon": "",
+  "ribbonVisible": false,
+  "derin_baglanti_ms": 422
+ },
+ "gorsel_test_412_metin200": {
+  "n": 4,
+  "full": 3,
+  "firstTop": 603,
+  "lastBottom": 926,
+  "imgTop": 118,
+  "imgH": 270,
+  "qTop": 402,
+  "overflowX": false,
+  "tabOn": [
+   "mT"
+  ],
+  "ribbon": "",
+  "ribbonVisible": false
+ },
+ "acilis_ana_ekran_ms": 99,
+ "harita_numaralari": {
+  "temel": "17",
+  "el": "5",
+  "tokalasma": "6",
+  "yuz": "1",
+  "kol": "7",
+  "kultur": "15",
+  "elyuz": "4",
+  "goz": "2",
+  "alan": "10",
+  "bacak": "9",
+  "bas": "3",
+  "govde": "8",
+  "aynalama": "11",
+  "nesne": "12",
+  "kur": "13",
+  "oturma": "14",
+  "sahne": "16",
+  "gorgu": "18"
+ },
+ "test_numaralari": {
+  "yuz": "1",
+  "goz": "2",
+  "bas": "3",
+  "elyuz": "4",
+  "el": "5",
+  "tokalasma": "6",
+  "kol": "7",
+  "govde": "8",
+  "bacak": "9",
+  "alan": "10",
+  "aynalama": "11",
+  "nesne": "12",
+  "kur": "13",
+  "oturma": "14",
+  "kultur": "15",
+  "sahne": "16",
+  "temel": "17"
+ },
+ "soru_gecis_ms_ortanca": 12,
+ "ilk_derse_dokunus": 1,
+ "yanlistan_ilgili_derse_dokunus": 1,
+ "dersten_ayni_soruya_donus_dokunus": 1,
+ "donuste_ayni_soru_cevapli": true
+}

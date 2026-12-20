@@ -1,0 +1,1238 @@
+sinif,tur,yer,ayrinti
+hata,eski ilerleme anahtarı çakışıyor (1.1-4),yuz|etkili|p150_2|32,6 farklı soru aynı anahtarı paylaşıyor
+hata,eski ilerleme anahtarı çakışıyor (1.1-4),kultur|beden|r085|69,2 farklı soru aynı anahtarı paylaşıyor
+hata,eski ilerleme anahtarı çakışıyor (1.1-4),goz|etkili|p081_1|74,2 farklı soru aynı anahtarı paylaşıyor
+hata,eski ilerleme anahtarı çakışıyor (1.1-4),goz|etkili|p083_1|112,2 farklı soru aynı anahtarı paylaşıyor
+hata,eski ilerleme anahtarı çakışıyor (1.1-4),govde|etkili|p171_1|49,5 farklı soru aynı anahtarı paylaşıyor
+hata,eski ilerleme anahtarı çakışıyor (1.1-4),kur|etkili|p179_6|139,2 farklı soru aynı anahtarı paylaşıyor
+hata,görseldeki yazı cevabı veriyor (uygulamada puan dışı),el|ep056_3_0_130_1000_1000|16lpipm,Görseldeki yazı (OCR: 'somurkan ve sinirli bir hale sahiptir') doğru şıkkı anlam olarak veriyor; OCR metni ve şıklar karşılaştırılarak elle işaretlendi
+hata,görseldeki yazı cevabı veriyor (uygulamada puan dışı),goz|ep076_1_0_0_1000_1000|1egfyxl,ortak kelimeler: baska bolgeye
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),el#54 ep056_1_0_0_400_1000,Bu kişi bir eliyle diğer bileğini arkadan kavramış. Kendinizi bu duruşta yakalarsanız kitaba göre ne yapmalısınız? → Ellerinizi arkada avuç avuca birleştirmek
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),el#63 ep100_3_0_0_1000_1000,"Başparmaklarını kemerine geçirmiş, elleri kasığı çerçeveleyen bu adamın duruşu hangisidir? → Kovboy Duruşu: cinsel girişkenlik, cesaret"
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),el#68 ep153_5_530_75_1000_700,Boynunu eliyle belirgin biçimde örten bu adam hakkında kitap ne söyler? → Erkekler rahatsızlıkta boyunlarını kadınlardan belirgin örter
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),el#91 ep058_1_0_0_1000_860,Ceket cebinden dışarıda kalan başparmaklar bir ofiste kim tarafından ve ne zaman kullanılır? → Patron ya da en kıdemli kişi tarafından
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),tokalasma#10 br034_0_0_1000_1000,Kitaba göre fotoğrafta soldaki adam bu karede hangi avantajı kullanıyor? → Sol taraf ve üstteki el avantajı
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),tokalasma#52 ep024_7_0_0_1000_1000,Kolun bir tulumba gibi pompalandığı bu el sıkışma hangisidir? → Tulumba Kolu
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),yuz#6 br061_0_0_1000_1000,Bu kadının gülümsemesi kitaptaki hangi tipe örnektir? → Gergin dudaklı gülümseme
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),yuz#9 br064_0_0_1000_1000,Bu karakterin gülümsemesi hangi tipe girer? → Çene düşürme gülümsemesi
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),yuz#21 ep028_1_0_0_1000_890,Kitapta bu karakter hangi gülümsemenin örneği olarak verilir? → Açık ağız gülümseme
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),yuz#51 ep161_3_0_65_1000_720,Dudaklarını yalayan bu adamın davranışı kitaba göre nedir? → Kendini sakinleştiren yatıştırıcı bir davranış
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),kol#46 ep041_3_0_0_1000_1000,"Bu adamın oturuşunda (kollar kavuşmuş, başparmaklar yukarı) baskın tarafı hangi işaret ele verir? → Yukarı kalkmış, görünen başparmaklar"
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),kultur#13 br087_0_0_490_1000,Bu adamın dudak ifadesi kitapta hangi kavramla ilişkilendirilir? → Duygusal kontrol ifadesi
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),elyuz#28 ep066_2_0_0_1000_1000,Kadın başını eline yaslamış. Kitaba göre bu ne anlatır? → Bıkkınlık; el başını taşıyıp uyumasını önlüyor
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),elyuz#36 ep242_1_50_0_950_415,"Konuşurken başı öne düşmüş, eliyle gözlerini kapatan bu erkek kitaba göre hangi yalan işaretlerini gösteriyor? → Aşağı bakma ve gözlerini ovuşturma"
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),elyuz#65 ep063_2_0_0_1000_1000,Kulağına dokunan ya da kulak memesini çeken kişi sembolik olarak ne yapıyor olabilir? → Duyduğu sözleri sembolik olarak engellemek
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),elyuz#67 ep064_4_0_0_680_1000,Eliyle ensesini/boynunu ovuşturan bu genç adam kitaba göre ne hissediyor olabilir? → Usanmışlık ve sinir; yalan da olabilir
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),elyuz#75 ep069_2_0_0_1000_880,"Schwarzenegger konuşurken sunucunun eli çenesinde. Bu sahnede kim neyi yapıyor? → Sunucu değerlendiriyor, konuk fikrini savunuyor"
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),goz#54 ep074_1_0_0_1000_1000,Başını eğip gözlerini yukarı kaldırarak bakan genç kızın bakışı neden etkilidir? → Gözleri iri ve çocuksu gösterip koruma isteği uyandırır
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),alan#17 br162_0_0_1000_1000,"Şemadaki bölge mesafeleri iki kadın arasında ve iki erkek arasında nasıl değişir? → İki kadın arasında kısalır, iki erkek arasında uzar"
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),alan#18 br269_0_0_1000_1000,Kitap bu ünlü olayı bölge/sahiplik bağlamında nasıl yorumlar? → Hayranlara bebeğe geçici ‘sahiplik’ yaşatma çabası
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),bacak#15 br184_0_0_1000_1000,Kitaba göre bu oturuş pozisyonu erkekler tarafından nasıl değerlendirildi? → En çekici oturuş
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),bacak#34 ep091_1_0_0_570_1000,"Bir bileği diğer dizinin üstünde, bacakları ‘4’ şeklinde oturan bu adam hangi tutumdadır? → Rekabetçi ve tartışmaya hazır bir tutumda"
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),bacak#46 ep122_3_0_0_1000_920,"Bu iki adam birbirine tam yüz yüze değil, aralarında açı bırakarak duruyor. Bu konum kitabın mantığına göre nasıl bir görüşmeye işaret eder? → Baskısız, rahat ve agresif olmayan bir görüşme"
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),bacak#47 ep122_2_0_0_540_1000,Adam vücudunu doğrudan kadına çevirmiş durumda. Kitaba göre bu hangi pozisyondur ve flört bağlamında neyi gösterir? → Kapalı pozisyon; ilgi ve yakınlık kurma isteği
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),bacak#67 ep156_2_0_35_1000_850,"Bileklerini sandalye bacaklarının arkasına kilitlemiş bu kadının davranışına kitap ne ad verir? → Donma davranışı (rahatsızlık, tedirginlik, endişe)"
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),bacak#68 ep085_3_0_0_1000_870,"Ayakları açık, sağlam basan bu kovboyların duruşu kitapta nasıl adlandırılır? → Kasık gösterisi: maço ve üstünlük duruşu"
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),bacak#72 ep087_3_300_50_1000_1000,"Ayakta bacak bacak üstüne atmak, kollar açık ve avuçlar görünürken yapılırsa (arkadaş grubunda) nasıl okunur? → Kollar açıksa rahat bir arkadaş ortamı"
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),bacak#73 ep090_1_0_0_480_1000,Avrupai/İngiliz bacak bacak üstüne atmada insanların çoğu hangi bacağı üste koyar? → Yaklaşık %70'i sol bacağı sağın üstüne
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),govde#4 br200_0_0_1000_1000,Kitaba göre bu iki adamın jest kümeleri hangi tutumu yansıtıyor? → Saldırgan bir tutumu
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),govde#18 ep156_7_0_0_1000_860,"Bu şekilde yayılarak oturmak kitaba göre nasıl bir davranıştır? → Bölgesel davranış; evde normal, iş görüşmesinde uygunsuz"
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),aynalama#17 ep111_1_0_0_720_1000,"Fotoğraftaki adam, yanındaki kadının el pozisyonunu kopyalıyor. Bu çifte bir şey satıyor olsaydınız kitaba göre neye dikkat ederdiniz? → Kararı muhtemelen kadının vereceğine"
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),aynalama#18 ep111_2_0_0_1000_830,Sağdaki fotoğrafta bir grup birlikte yürüyor. Kitaba göre grubun en önünde yürüyen kişi genellikle kimdir? → Grubun en yüksek statülü kişisi
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),nesne#1 br222_0_0_550_1000,Kitaba göre bu adamın dumanı üfleme biçimi en çok hangi ruh halini düşündürür? → Olumlu ve emin bir ruh halini
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),nesne#2 br222_500_0_1000_1000,Bu adamın dumanı üfleme yönü kitaba göre hangi tutumu düşündürür? → Olumsuz ya da şüpheci tutumu
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),nesne#8 br225_0_0_470_1000,Kitaba göre bu kadın konuşmaya başlamadan önce gözlüğüyle ne yapmalıdır? → Gözlüğü çıkarıp öyle konuşmalı
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),nesne#17 ep115_1_0_0_1000_860,"Soldaki kalın siyah çerçeve ile sağdaki abartılı, süslü çerçeve kitaba göre nasıl farklı algılanır? → Kalın çerçeve samimi ve zeki gösterir; abartılı göstermez"
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),nesne#26 ep046_3_0_120_1000_1000,Bu iki karede kadın fincanı farklı yerlerde tutuyor. Hangisi söylenenlere daha açık olduğunu gösterir ve neden? → Sağdaki; fincan vücudun yanında olduğu için bariyer yok
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),kur#12 br250_0_0_1000_1000,Bu oturuş pozisyonu kitapta nasıl anlatılır? → Erkeklerin en çekici bulduğu oturuş
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),kur#28 ep130_1_0_0_1000_1000,Elini bileğinden aşağı doğru bükük tutan bu kadının jesti kitaba göre ne anlama gelir ve iş ortamında nasıl algılanır? → Teslimiyet ve dikkat çekme; iş ortamında itibarı düşürür
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),kur#37 ep134_1_0_0_850_850,Bu kadının oturuş biçimi kitaba göre nasıl değerlendirilir? → Erkeklerce en çekici bulunan oturuş
+inceleme,hassas başlıkta kesinlik bildiren ifade,kur#47 ep180_1_0_635_1000_1000,Bu hareketi görünce kesin yargıya varmadan önce kitaba göre neyi hesaba katmalısınız? → Ayakkabı vurmasını ve diğer işaretleri
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),kur#48 ep179_6_0_0_1000_1000,"Mağazaya giren bir müşteri fotoğraftaki gibi iki ayak ucunu da satış danışmanına çevirmişse, kitaptaki satış eğitimine göre bu ne demektir? → Müşteri ilgilidir; hedef duruş sağlanmıştır"
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),kur#50 ep179_6_0_0_1000_1000,Kitabın erkeklere özel ‘Ayaklar Nereye Bakıyor?’ bölümüne göre ayak uçlarının fotoğraftaki gibi karşınızdakine dönük olması ne mesaj verir? → Onunla ilgilendiğinizi; ayaklar ilgiyi gösterir
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),kur#54 ep204_1_194_92_805_363,"Kadının başını partnerinin omzuna yaslayıp ona sarılması kitaba göre nasıl yorumlanır? → Önce kendini, sonra partnerini rahatlatan sevgi dolu yakınlık"
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),kur#59 ep207_1_189_158_827_414,Karşılıklı gülümseyerek sohbet eden ve vakit geçiren bu çift için kitaba göre ne söylenebilir? → Konu ne olursa olsun sohbet edebiliyorlar; aralarında bağ var
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),kur#82 ep225_1_50_0_520_178,"Gözbebeği küçülmüş bu göz kitaba göre hangi ruh halini yansıtır? → Kızgın, olumsuz bir ruh halini"
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),kur#92 ep232_1_683_375_920_710,Çizimdeki bu kadının oturuş pozisyonu kitaba göre hangisidir? → Bacak dolama: çoğu erkeğe en çekici gelen oturuş
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),kur#103 ep093_4_0_0_1000_760,"Bu iki oturuştan biri erkeklerin en çekici bulduğu pozisyon, diğeri utangaç kadınların oturuşudur. Hangisi hangisidir? → Soldaki en çekici bulunan, sağdaki utangaç oturuş"
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),kur#104 ep100_4_0_100_900_1000,"Başparmaklarını kemer ya da cebe takan, parmaklarıyla kalçasını çerçeveleyen bu kadının duruşu kitapta nasıl tanımlanır? → Cinsel açıdan iddialı (girişken) bir kadın duruşu"
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),oturma#6 br278_0_0_1000_1000,Bu düzende masanın ortasındaki kesik çizgi kitaba göre neyi simgeler? → Masanın ikiye bölünmesini
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),oturma#18 br290_0_0_1000_1000,Kadının gövdesini doğrudan adama çevirmesi kitaba göre neyi iletir? → Doğrudan cevap beklediğini
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),oturma#19 br291_0_0_1000_1000,"Kadının gövdesini adamdan uzağa çevirmesi kitaba göre hangi tür sorular için uygundur? → Hassas, utandırıcı sorular"
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),oturma#20 br292_0_0_1000_1000,"John'un ilk ofis düzenindeki ziyaretçi sandalyesinin konumu kitaba göre neden sorunluydu? → Rekabet konumu, sırt kapıya"
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),oturma#24 ep143_2_0_0_1000_1000,"Bu masa düzeni hangi toplantılar için daha yararlıdır? → Kısa süreli, sonuca yönelik toplantılar"
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),oturma#45 ep104_3_0_150_340_1000,Ellerini dizlerine koyup öne eğilen bu adam ne istiyor? → Konuşmayı bitirip kalkmak istiyor
+inceleme,doğru şıktaki kelime kökte geçiyor (ipucu),sahne#47 ep138_2_0_0_1000_1000,Sağdaki kadın sahnedeki hangi adamla ilgileniyor? → En soldaki adamla
+inceleme,püf noktası cevabı aynen içeriyor (sınavda gizlenmeli),bd04 q Kitaba göre avuç yukarı (boyun eğici) tokalaşma hangi durumd,Özür dilerken
+inceleme,püf noktası cevabı aynen içeriyor (sınavda gizlenmeli),bd04 q Kitaba göre en saldırgan tokalaşma hangisidir?,Avuç aşağı itme
+inceleme,püf noktası cevabı aynen içeriyor (sınavda gizlenmeli),bd47 q Kapalıdan açığa geçiş sürecinin son aşaması hangisidir?,Ayak önde pozisyonu
+inceleme,püf noktası cevabı aynen içeriyor (sınavda gizlenmeli),bd72 q Gözlük takan biri için kitabın konuşma–dinleme kuralı nedir?,"Konuşurken çıkar, dinlerken tak"
+inceleme,püf noktası cevabı aynen içeriyor (sınavda gizlenmeli),bd76 q Kitaba göre halk içinde en yaygın erkek cinsel gösterisi han,Kasık düzeltme
+inceleme,püf noktası cevabı aynen içeriyor (sınavda gizlenmeli),bd77 q Satış temsilcisi bir müşterinin evinde oturmadan önce ne sor,“Hangi koltuk sizin?”
+inceleme,püf noktası cevabı aynen içeriyor (sınavda gizlenmeli),bd78 q Masası bariyer olmayan yöneticiler çalışanlarınca nasıl tanı,Adil ve dinlemeye açık
+inceleme,püf noktası cevabı aynen içeriyor (sınavda gizlenmeli),bd82 q Yedi sırra göre jest yaparken eller nerede olmalıdır?,Çene hizasının altında
+inceleme,püf noktası cevabı aynen içeriyor (sınavda gizlenmeli),bd82 q Yedi sırra göre konuşurken hangi baş hareketi kullanılmalıdı,Üçlü baş sallama
+inceleme,püf noktası cevabı aynen içeriyor (sınavda gizlenmeli),eb02 q Kitaba göre tokalaşmaların en agresifi hangisidir?,Avuç-Aşağı Hamle
+inceleme,püf noktası cevabı aynen içeriyor (sınavda gizlenmeli),eb05 s Kitaba göre hangi duruş kendinizi daha özgüvenli hissetmeniz,Ellerinizi arkada avuç avuca birleştirip dik durmak
+inceleme,püf noktası cevabı aynen içeriyor (sınavda gizlenmeli),eb07 q Kitaba göre kur yaparken ‘Hangimiz Daha Güçlü’ bakışmasını k,Soğuk ve samimiyetsiz
+inceleme,püf noktası cevabı aynen içeriyor (sınavda gizlenmeli),eb14 q Sahne 14'te soldaki adamla kadının birbirini aynalaması kita,Kitap desteği
+inceleme,püf noktası cevabı aynen içeriyor (sınavda gizlenmeli),eb15 s Hangi masayı seçmelisin?,Yuvarlak masa
+inceleme,püf noktası cevabı aynen içeriyor (sınavda gizlenmeli),eb15 s Kitaba göre nasıl oturmalısın?,Karşı karşıya
+inceleme,püf noktası cevabı aynen içeriyor (sınavda gizlenmeli),eb15 s Bu hareket ne anlatıyor?,Zaman kazanıyor ve değerlendiriyor
+inceleme,püf noktası cevabı aynen içeriyor (sınavda gizlenmeli),eb15 q Kitaba göre otoriter oturma düzeni hangi masadır?,Dikdörtgen masa
+inceleme,püf noktası cevabı aynen içeriyor (sınavda gizlenmeli),eb15 q Yuvarlak masada liderin tam karşısına oturmak ne yaşatır?,Muhalefet ve rekabet duygusu
+inceleme,püf noktası cevabı aynen içeriyor (sınavda gizlenmeli),eb16 q Yoğun üzüntüde kaşlarda ne olur?,Birbirine yaklaşır
+inceleme,püf noktası cevabı aynen içeriyor (sınavda gizlenmeli),eb18 q Kitaba göre olumsuz bir duyguyu yansıtan göz kısma ne kadar ,Saniyenin 1/8'i kadar
+inceleme,püf noktası cevabı aynen içeriyor (sınavda gizlenmeli),eb21 s Kitaba göre bu davranışın gizli mesajı nedir?,Seni önemsiyorum
+inceleme,püf noktası cevabı aynen içeriyor (sınavda gizlenmeli),eb23 q Üçüncü kurala göre bir yerde otururken ya da beklerken nasıl,Bu yer şimdilik benim
+inceleme,püf noktası cevabı aynen içeriyor (sınavda gizlenmeli),eb23 q Yazar başla onaylamayı abartan kişiler için hangi esprili be,Ağaçkakan Woody
+inceleme,püf noktası cevabı aynen içeriyor (sınavda gizlenmeli),eb23 q Kitaba göre sohbet sırasında içecek nerede tutulmalıdır?,Bel hizasında
+inceleme,püf noktası cevabı aynen içeriyor (sınavda gizlenmeli),eb25 q Kitaba göre partnerin siz konuşurken sık sık yaklaşıp uzakla,"Duygularını söylediklerinize göre ayarladığını, samimi olmadığını"
+inceleme,püf noktası cevabı aynen içeriyor (sınavda gizlenmeli),eb27 q Kitaba göre bacakları yavaşça kavuşturup ayırma ve uyluğu ok,Alçak sesle konuşma
+inceleme,püf noktası cevabı aynen içeriyor (sınavda gizlenmeli),eb33 s Müşteriyi nereye oturtmalısınız?,Sağ arka koltuğa
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),temel bd01,Mehrabian oranları
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),temel bd01,Kinesik (kinesics)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),temel bd01,Kaç yüz ifadesi?
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),temel bd01,İlk kanaat süresi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),temel bd01,Telefon vs. yüz yüze
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),temel bd01,Darwin'in kitabı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),temel bd01,Okumanın üç bileşeni
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),temel bd01,Bob Hawke'ın elleri
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),temel bd01,Sezgi (intuition) nedir?
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),temel bd01,Beyin alanları iddiası
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),temel bd01,Elinin tersini tanıma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),temel bd01,Ayna deneyi sonuçları
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),temel bd02,Kural 1
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),temel bd02,Kural 2
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),temel bd02,Kural 3
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),temel bd02,Sözsüz sinyalin gücü
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),temel bd02,Freud ve alyans
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),temel bd02,Kol kavuşturma yönü
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),temel bd02,Baş sallama (evet)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),temel bd02,Baş çevirme (hayır)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),temel bd02,Sırıtma (sneer)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),temel bd02,Omuz silkmenin 3 parçası
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),temel bd02,Yalancı iş adayı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),temel bd02,Günlük alıştırma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd03,İlk 5-7 sallama
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd03,Mahkemede el
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd03,Gizlenen avuçlar
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd03,Eller cepte
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd03,Neden-sonuç yasası
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd03,Avuç gücü (Palm Power)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd03,Üç avuç komutu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd03,Sözü devretme (handover)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd03,Avuç aşağı + eşit konum
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd03,Nazi selamı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd03,Uzatılmış parmak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd03,Malezya ve Filipinler
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd03,Sallama sayıları
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd03,Wai
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma bd04,Üstteki el (Upper Hand)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma bd04,Tokalaşmadaki üç tutum
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma bd04,350 yönetici araştırması
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma bd04,Chaplin (2001)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma bd04,Boyun eğici tokalaşma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma bd04,Eşitlik tokalaşması
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma bd04,Uyumun iki şartı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma bd04,%20 kuralı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma bd04,Erkek ve kadın el gücü
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma bd04,Sağa adım tekniği
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma bd04,Sağ ayakla adım atanlar
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma bd04,Elin üstüne el tekniği
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma bd04,Son çare
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma bd04,Soğuk-nemli elin nedeni
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma bd04,Soğuk ele iki çözüm
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma bd04,Sol taraf avantajı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma bd04,"Kennedy-Nixon, 1960"
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma bd04,Sağ taraftaysan çözüm
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma bd05,“Bir daha deneyelim!”
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma bd05,Yakınlık termometresi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma bd05,Dış kenar tutuşları
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma bd05,Bağ yoksa kural
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma bd05,Islak Balık (Wet Fish)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma bd05,Kronik terleme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma bd05,Mengene (Vise)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma bd05,Pompa Kolu (Pump Handle)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma bd05,"Arafat-Rabin, 1993"
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma bd05,10/10 tokalaşma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd21,Zygomatic major
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd21,Orbicularis oculi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd21,Duchenne gülümsemesi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd21,FACS
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd21,“Cheese” demek
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd21,Korku yüzü (fear face)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd21,Oyun yüzü (play face)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd21,Alt dudağı öne itmek
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd21,Dimberg deneyi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd21,Hugh Grant deneyi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd21,Yalancının gülümsemesi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd21,Gülümseyerek özür
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd22,Gergin dudaklı gülümseme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd22,Branson örneği
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd22,Ayna testi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd22,Çene düşürme örnekleri
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd22,Diana'nın gülümsemesi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd22,Birdwhistell'in bulgusu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd22,Teksas ve New York
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd22,Asık ağıza çözüm
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd22,Hecht ve La France
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd22,%26
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd22,Gülümsemeyen yüz algısı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd23,Kahkahanın bedene etkisi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd23,Rubenstein
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd23,William Fry
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd23,15 / 400
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd23,Davidson (EEG)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd23,Arnie Cann
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd23,Şempanze kahkahası
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd23,Dik yürüyüş ve konuşma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd23,Endorfin
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd23,Norman Cousins
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd23,Fıkranın mekanizması
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd23,Kahkaha ve ağlama
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd23,Provine: %15
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd23,Provine: 30 kat
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd23,Karen Machleit
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd23,Üstün kahkaha stratejisi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz bd23,Bölüm 3'ün ana dersi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol bd24,Kol kavuşturmanın kökeni
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol bd24,Kollar neyi korur?
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol bd24,%38
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol bd24,1989 tekrar testi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol bd24,Kolçaklı sandalye
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol bd24,“Rahatım” savunması
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol bd24,Kol rotasyonu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol bd24,Kadınlar ve kol açıklığı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol bd24,Beden dili ve sözler
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol bd24,Tavır-hareket döngüsü
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol bd24,Kolları açtırma yöntemi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol bd24,Patronun kolları
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol bd24,Simetrik / asimetrik poz
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol bd24,Silahlı polis
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol bd25,Kamufle kol bariyeri
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol bd25,Erkek kamuflajları
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol bd25,Gözlem için en iyi an
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol bd25,Çiçek ve çanta
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol bd25,Kraliçe'nin çantası
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol bd25,İki elle bardak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol bd25,Fincan karşı tarafta
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol bd25,Fincan yanda
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol bd25,Dirsekler kolçakta
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol bd25,Telefon kulübesi testi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol bd25,Kültüre göre iade oranı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol bd25,Kadınlar ve dokunma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol bd25,Ters tepen dokunuş
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol bd25,Garson deneyi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol bd25,Tokalaşma önerisi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kultur bd26,Banyo kapısı testi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kultur bd26,Kaldırım kuralı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kultur bd26,Güneş gözlüğü
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kultur bd26,İki sayısı: Anglo-Sakson
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kultur bd26,İki sayısı: Avrupalı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kultur bd26,Avuç açık beş parmak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kultur bd26,Kaldırılmış serçe parmak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kultur bd26,Boynuz işareti
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kultur bd26,Başparmak + serçe parmak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kultur bd26,Amerikalılaşma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kultur bd26,Ekman'ın 21 kültürü
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kultur bd26,Camras
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kultur bd26,Büyük kültürel farklar
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kultur bd26,Suudi el ele yürüme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kultur bd26,Tokalaşma sallayışı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kultur bd26,Yanak öpücüğü sayısı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kultur bd26,Hillary ve Norgay
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kultur bd26,İtalya'da söz hakkı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kultur bd26,Saygının sözsüz yolu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kultur bd27,VIII. Henry
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kultur bd27,Japonya'da eğilme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kultur bd27,Japon “Hai”
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kultur bd27,Japon “hayır”ı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kultur bd27,Burun silme farkı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kultur bd27,OK'nin kökeni (iddialar)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kultur bd27,Halka işareti: Japonya
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kultur bd27,Nixon'ın hatası
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kultur bd27,Yurt dışı altın kuralı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kultur bd27,Başparmak: Yunanistan
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kultur bd27,Başparmağın gücü
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kultur bd27,Churchill'in V'si
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kultur bd27,Yeni ülkede ilk kural
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kultur bd27,Roger Axtell
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd28,Eldeki kemik sayısı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd28,El-beyin bağlantısı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd28,Napolyon pozu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd28,İtalya'da söz hakkı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd28,Beattie ve McLoughlin
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd28,Avuç ovuşturma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd28,Bağlam uyarısı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd28,Kenetlenmiş eller
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd28,Nierenberg ve Calero
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd28,Kenetli elleri çözmek
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd28,Kule (steeple)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd28,Dua pozisyonundaki kule
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd28,Kuleden kaçınma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd28,Satrançta kule
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd29,Edinburgh Dükü pozu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd29,Gövde önünü açmak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd29,Silahlı / silahsız polis
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd29,Üst kol kavrama
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd29,Bilek kavramaya çözüm
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd29,Başparmak gösterileri
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd29,El falında başparmak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd29,Başparmak ve statü
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd29,“Naçizane” avukat
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd29,Alçakgönüllü görünmek
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd29,Arka cepten başparmaklar
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd29,Başparmakla işaret etmek
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el bd29,Roma ve başparmak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz bd41,Beyaz yalan
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz bd41,Kötü niyetli yalan
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz bd41,Feldman çalışması
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz bd41,Patterson bulgusu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz bd41,Üç bilge maymun
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz bd41,Mikro jestler
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz bd41,Ağız kapama
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz bd41,“Şşş” jesti
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz bd41,Pinokyo etkisi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz bd41,Clinton'ın ifadesi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz bd41,Gerçek kaşıntı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz bd41,Göz ovma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz bd41,Kulak tutma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz bd41,Boyun kaşıma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz bd41,Yaka çekme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz bd41,Yaka çekene ne sorulur?
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz bd41,Parmak ağızda
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz bd42,El başı taşıyor
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz bd42,Sıkılmanın aşamaları
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz bd42,İlgili değerlendirme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz bd42,Eleştirel değerlendirme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz bd42,Jesti tutmanın etkisi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz bd42,Eleştireli yumuşatmak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz bd42,Düşünen Adam
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz bd42,Çene sıvazlama
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz bd42,Çene sıvazlama → kapanma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz bd42,Oyalanma kümesi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz bd42,Erector pili
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz bd42,Alına vurma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz bd42,Enseye vurma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz bd42,Nierenberg bulgusu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz bd42,Çifte anlam dersi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz bd43,Göz bebeği büyümesi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz bd43,Boncuk göz / yılan gözü
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz bd43,Pupillometri
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz bd43,Hess ve problem çözme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz bd43,Revlon kampanyası
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz bd43,Loş ışık ve romantizm
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz bd43,Kart oyuncuları deneyi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz bd43,Belladonna
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz bd43,Göz şeridi testi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz bd43,Sklera (göz akı)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz bd43,Kaş kaldırma selamı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz bd43,Kaş indirmek / kaldırmak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz bd43,JFK'nin kaşları
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz bd43,“Yukarı bakma” kümesi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz bd43,Argyle bakış oranları
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz bd43,Bağ kuran bakış süresi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz bd43,Önce gözünü kaçıran
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz bd43,Dikkat çeken bakış
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz bd43,Yalancı ve göz teması
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz bd43,Saldırıyı önleyen küme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz bd44,Yan bakış + çatık kaş
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz bd44,Normal göz kırpma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz bd44,Uzun göz kırpma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz bd44,Tepeden bakma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz bd44,Kaçamak gözler
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz bd44,Sosyal bakış
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz bd44,Samimi bakış
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz bd44,Güç bakışı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz bd44,Politikacının dersi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz bd44,“Sorunlu göz” deneyi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz bd44,Mülakatın ilk saniyeleri
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz bd44,NLP: yukarı bakış
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz bd44,NLP: yana bakış
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz bd44,Kanal dağılımı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz bd44,Büyük salonda göz teması
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz bd44,Görsel sunumda duyular
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz bd44,Wharton bulgusu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz bd44,Davetkâr bakış
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd45,Proksemik
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd45,Kişisel alan balonu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd45,Aslan örneği
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd45,Mahrem bölge
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd45,Yakın mahrem bölge
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd45,Kişisel bölge
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd45,Sosyal bölge
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd45,Kamusal bölge
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd45,Altın kural
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd45,Sarılmada kalça mesafesi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd45,Statü istisnası
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd45,Asansör kuralları
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd45,Maskeleme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd45,“Kişi olmayanlar”
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd45,Kalabalık öfkesi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd45,James Adası geyikleri
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd45,Sorgu tekniği
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd45,Yer seçme ritüeli
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd45,Tuvalet istisnası
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd45,Öğle yemeği testi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd46,İtalyan çift dersi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd46,Yaklaşım (advance)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd46,Yaklaşım reddedilince
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd46,Yaklaşım kabul edilince
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd46,Japon “valsi”
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd46,Karşılıklı etiketler
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd46,Şehirli el sıkışma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd46,Kasabalı el sıkışma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd46,Issız bölgeden gelen
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd46,Bölge işaretleme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd46,Morris kütüphane bulgusu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd46,Misafirin sorusu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd46,Araba bölgesi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd46,Yol öfkesi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd46,Asansör-yol karşıtlığı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd46,Koza sürücü
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd46,Sırta vuran neşeli tip
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd46,Mesafe testi dersi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd47,Farkındalık sırası
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd47,Ayak sallamak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd47,"Hızlı, geniş kol sallama"
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd47,Ekman'ın bulgusu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd47,Cam masa
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd47,Bacakların iki amacı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd47,Açık / çapraz bacak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd47,Hazır ol duruşu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd47,Ayak önde
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd47,Tanımayanlar grubu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd47,Tanıyanlar grubu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd47,Kapalı duruş testi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd47,Üşüyen mi savunmacı mı?
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd47,“Rahatım” bahanesi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd47,Açılma sırası
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd47,Tek kol bariyeri
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd48,Avrupa bacak çaprazı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd48,Amerikan 4 figürü
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd48,4 figürü ve kültür
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd48,Karar anı kuralı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd48,Kapalı dinleyiciyi açmak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd48,4 figürü kelepçesi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd48,Erkek bilek kilidi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd48,Kadın bilek kilidi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd48,Bilek kilidinin anlamı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd48,Sanıklar ve bilek kilidi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd48,Diş hastaları
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd48,Nierenberg & Calero
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd48,Kilidi çözmenin yolları
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd48,Borç tahsildarı dersi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd48,Kısa etek sendromu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd48,“Rahatım” yanılgısı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd48,Bacak dolama
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd48,Paralel bacaklar
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd48,Ayak öne / geri
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd48,“Olmaz” beden dili
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bas bd49,Sarılmada sırt sıvazlama
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bas bd49,Hava öpücüğü
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bas bd49,Baş sallama (evet)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bas bd49,Japonya'da baş sallama
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bas bd49,Üçlü baş sallama
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bas bd49,Baş sallamanın çift yönü
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bas bd49,Onay soruları
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bas bd49,Baş sallama (hayır)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bas bd49,Onay + baş iki yana
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bas bd49,Baş dik
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bas bd49,Çene itişi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bas bd49,Baş eğme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bas bd49,Darwin'in gözlemi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bas bd49,Baş aşağı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bas bd49,İngiliz baş bükme selamı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bas bd49,Baş gömme (head duck)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bas bd49,Hayali tüy toplama
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bas bd49,Tüy toplayana yanıt
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde bd50,Eller belde
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde bd50,Sivri dirsekler
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde bd50,Ceket açık + eller belde
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde bd50,Kovboy duruşu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde bd50,Oturarak bacak açma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde bd50,Bacak koltuk kolunda
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde bd50,Sandalyeye ters oturmak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde bd50,Ters oturana çözüm
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde bd50,Mancınık
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde bd50,Mancınığa çözüm
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde bd50,Mancınık ve hiyerarşi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde bd50,Oturarak hazır olma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde bd50,Başlangıç pozisyonu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),aynalama bd51,Aynalama (mirroring)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),aynalama bd51,Aynalamanın mesajı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),aynalama bd51,Esneme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),aynalama bd51,Grup senkronu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),aynalama bd51,Kuyruk
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),aynalama bd51,Mikro aynalama
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),aynalama bd51,Senkronun başlangıcı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),aynalama bd51,“Titreşimler doğru”
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),aynalama bd51,Sebep-sonuç
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),aynalama bd51,Beattie bulgusu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),aynalama bd51,Erkeğin yüz aynalaması
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),aynalama bd51,Erkeğin duygusuz maskesi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),aynalama bd51,Kadınlar için öneri
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),aynalama bd51,Benzeşen çiftler
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),aynalama bd51,Gottman (2000)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),aynalama bd51,Aynalamayı kim başlatır?
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),aynalama bd51,Scheflen bulgusu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),aynalama bd51,Pacing (ses eşleme)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),aynalama bd51,Konuşma hızı kuralı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),aynalama bd51,Patronu aynalamak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),aynalama bd51,Aynalamada üç seçenek
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),aynalama bd51,Çiftte karar verici
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),aynalama bd51,Sunum ekibi taktiği
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne bd71,Başparmak emme ve sigara
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne bd71,Bağımlı içici
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne bd71,Sosyal içici
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne bd71,Parrot çalışması
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne bd71,Çekiç benzetmesi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne bd71,Kadınların sigara tutuşu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne bd71,Erkeklerin sigara tutuşu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne bd71,Duman yukarı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne bd71,Duman aşağı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne bd71,Duman hızı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne bd71,Poker blöfü örneği
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne bd71,1978 pazarlık çalışması
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne bd71,Hızlı karar için
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne bd71,Puro
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne bd71,Sigarayı erken söndürmek
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne bd71,Söndürme tarzı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne bd72,Gözlük ve IQ algısı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne bd72,Bir beden büyük gözlük
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne bd72,Camları silmek
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne bd72,Gözlüğü yeniden takmak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne bd72,Gözlüğü masaya fırlatmak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne bd72,Gözlükle sohbet yönetimi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne bd72,Kontakt lens etkisi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne bd72,Başa takılan gözlük
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne bd72,Makyaj + gözlük (deney)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne bd72,Makyajsız asistanlar
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne bd72,Mat/pastel ruj
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne bd72,Rujsuz kadın (deney)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne bd72,İnce evrak çantası
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne bd72,Çantanın taşınacağı el
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne bd72,Bölüm 13'ün özü
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd73,Gövde ve ayak yönü
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd73,"Baş sana, ayaklar çıkışa"
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd73,Açık pozisyon
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd73,Üçgen formasyonu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd73,Dar alanda açı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd73,Kapalı pozisyon
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd73,Erkeklerin çekindiği yön
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd73,Kadınların çekindiği yön
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd73,Gruba kabul edilmek
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd73,Gruba kabul edilmemek
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd73,Sonradan kapanan ikili
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd73,Ayak yönlendirme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd73,İki ayak bitişik
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak bd73,Olumlu jest kümesi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd74,Scheflen'in gözlemi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd74,Plaj örneği
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd74,Beden dilinin kurda rolü
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd74,Renkli erkek
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd74,Metroseksüel
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd74,Graham'ın yöntemi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd74,Çekmek / caydırmak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd74,Sayı oyunu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd74,Dostluk ≠ cinsel ilgi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd74,“Hayır = belki” esprisi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd74,Aşama 1: Göz teması
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd74,Aşama 2: Gülümseme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd74,Aşama 4: Konuşma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd74,Aşama 5: Dokunma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd74,Tokalaşma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd75,Ruj (kitaba göre)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd75,3. Kendine dokunma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd75,Yaralı kanat benzetmesi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd75,8. Kalça sallama
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd75,9. Pelvis eğimi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd75,Devendra Singh bulgusu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd75,10. El çantası yakında
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd75,12. Ayakkabıyla oynama
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd75,Diğer bacak sinyalleri
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd75,Okuma ilkesi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd76,Balık ve yem benzetmesi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd76,Bebekler ve yüzler
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd76,Dekolte (kitaba göre)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd76,Purdue otostop çalışması
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd76,Soğuk balık
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd76,Erkek kur gösterileri
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd76,Gillette 2004
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd76,Erkek çekidüzen jestleri
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd76,Konuşma stratejisi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd76,Codpiece
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd76,Kasık düzeltme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd76,Kravat testi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd76,Derin ses
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd77,Yaslanmak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd77,Dokunulan mülk
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd77,Kapı pervazına yaslanmak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd77,“Hangi koltuk sizin?”
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd77,İlk izlenim
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd77,Ayaklar masada
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd77,Yükseklik ve statü
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd77,Asker selamı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd77,Japon eğilme makinesi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd77,Bruce Ellis
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd77,Söz kesilmek
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd77,Boy ve maaş
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd77,TV'de algılanan boy
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd77,Wilson 1968
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd77,Zemin testi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd77,Philip Heinicy
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd77,TV tartışması dersi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd77,Öfkeli müşteri
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd77,Pawlowski 2004
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),alan bd77,Pencere taktiği
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd78,Robert Sommer
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd78,Mark Knapp'in uyarısı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd78,Masa testi cevapları
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd78,B1 köşe pozisyonu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd78,B2 işbirliği pozisyonu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd78,A. G. White deneyi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd78,Pease 1990 ofis deneyi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd78,Bariyersiz yönetici
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd78,B4 bağımsız pozisyon
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd78,Kare masa
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd78,Sağ kol
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd78,Yuvarlak masa yüzdeleri
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd78,Dahil etme tekniği
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd78,D konumu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd78,Sağ görüş alanı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd78,Kershner gözlemi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd78,Çekingen misafir deneyi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd78,Konuşmacı uyarısı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd78,Yemekte karar
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd79,Adam'ın hikâyesi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd79,Mülakat ve sevilmek
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd79,Bernieri çalışması
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd79,Statü ve jest
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd79,James Bond ilkesi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd79,İlk izlenim rakamları
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd79,Anahtar 2: Giriş
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd79,Anahtar 3: Yaklaşım
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd79,Anahtar 4: Tokalaşma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd79,Anahtar 5: Oturmak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd79,Anahtar 6: Oturma alanı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd79,Anahtar 7: Jestler
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd79,Anahtar 8: Mesafe
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd79,Anahtar 9: Çıkış
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd79,Bekletilmek
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd79,Sahte acil arama önerisi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd79,Fake it till you make it
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd79,Kuş deneyi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd79,Strateji 2: Sırtı kapıya
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd79,Strateji 6: İnce çanta
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd79,Zihinsel prova
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd80,Sırt yüksekliği
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd80,Döner sandalye
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd80,Sabit sandalye
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd80,Güç katan aksesuarlar
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd80,Sandalye yüksekliği
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd80,Sandalye konumu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd80,Masa bölgeleri
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd80,Nesneyi sınıra koy
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd80,Bakıp almıyorsa
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd80,Kendi tarafına alırsa
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd80,Geri iterse
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd80,45° açılış
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd80,Doğrudan gövde yönü
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd80,45° uzağa dönmek
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd80,Şeffaf cam bölme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma bd80,John'un yeni düzeni
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),sahne bd81,Fil illüzyonu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),sahne bd81,Sahne testi puanlaması
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),sahne bd81,Donmuş jest uyarısı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),sahne bd81,Sahne 1 (3 sinyal)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),sahne bd81,Sahne 2 (5 sinyal)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),sahne bd81,Sahne 3 (3 sinyal)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),sahne bd81,Sahne 4 (5 sinyal)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),sahne bd81,Sahne 5 (4 sinyal)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),sahne bd81,Sahne 6 (3 sinyal)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),sahne bd81,Sahne 7 (5 sinyal)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),sahne bd81,Sahne 8 (6 sinyal)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),sahne bd81,Sahne 9 (13 sinyal)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),sahne bd81,Sahne 10 (14 sinyal)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),sahne bd81,Sahne 11 (12 sinyal)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),sahne bd81,Sahne 12 (11 sinyal)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),sahne bd81,Sahne 13 (12 sinyal)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),sahne bd81,Sahne 14 (8 sinyal)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),sahne bd81,Sahne 15 (15 sinyal)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),sahne bd81,Sahne 16a (9 sinyal)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),sahne bd81,Sahne 16b (11 sinyal)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),sahne bd81,Sahne 16c (15 sinyal)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),sahne bd81,Kendini tutma jestleri
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),sahne bd81,Puan aralıkları
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd82,Beden dili değişince
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd82,İlk tuhaflık hissi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd82,Bisiklet benzetmesi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd82,Beyin ve beden dili
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd82,Sağlıklı sınır
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd82,Spagetti western
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd82,Sır 1: Yüz
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd82,Sır 2: Jestler
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd82,Sır 3: Baş hareketi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd82,Sır 4: Göz teması
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd82,Sır 5: Duruş
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd82,Sır 6: Bölge
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd82,Sır 7: Ayna
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur bd82,Pratik önerisi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el eb01,Açık avuçlar
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el eb01,Üç avuç komutu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el eb01,Avuç-Yukarı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el eb01,Avuç-Aşağı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el eb01,Nazi selamı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma eb02,Tokalaşmanın kökeni
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma eb02,Romalıların selamı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma eb02,Kaç kez sallanır?
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma eb02,Üstün El
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma eb02,Hâkimiyet mesajı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma eb02,İtaatkârlık mesajı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma eb02,350 yönetici çalışması
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma eb02,"Chaplin (2001, Alabama)"
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma eb02,İtaatkâr el sıkışma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma eb02,Uyumun iki unsuru
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma eb02,7'ye 5 / 7'ye 9 kuralı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma eb02,Avuç-Aşağı Hamle
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma eb02,Sağa Adım Atma Tekniği
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma eb02,El-Üstte Tekniği
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma eb02,Son çare
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma eb02,Sol taraf avantajı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma eb02,JFK–Nixon 1960
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma eb02,Samimiyet termometresi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),tokalasma eb02,En kötü sekiz el sıkışma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb03,Gerçek gülümseme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb03,Sahte gülümseme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb03,“Peynir” demek
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb03,En sık beş gülümseme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb03,Richard Branson
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb03,Çarpık Gülümseme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb03,Ayna deneyi (A–B–C)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb03,Açık Ağız Gülümseme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb03,George W. Bush
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb03,Teksas vs. New York
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb03,Jimmy Carter
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb03,Endorfin
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb03,Norman Cousins
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb03,Paul Ekman'ın bulgusu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb03,Dudak Bükme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb03,Dudak bükene tepkimiz
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb03,Robert Provine – flört
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb03,Üstün kişi ve kahkaha
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol eb04,‘Ama ben böyle rahatım’
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol eb04,Çift Kol Tutma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol eb04,Kısmi Kol Kavuşturma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol eb04,Bozuk Fermuar Pozisyonu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol eb04,Bardağı iki elle tutmak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol eb04,Kupa vücudun önünde
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol eb04,Kupa vücudun yanında
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol eb04,Telefon Kulübesi Testi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol eb04,Garson bahşiş deneyi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol eb04,Belediye meclisi gözlemi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol eb04,Kadın–erkek kol dönüşü
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el eb05,Avuçları ovuşturmak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el eb05,Hızlı avuç ovuşturma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el eb05,Yavaş avuç ovuşturma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el eb05,Elleri kenetlemek
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el eb05,Nierenberg ve Calero
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el eb05,Kenetli elleri çözmek
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el eb05,Çan Kulesi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el eb05,Dua biçiminde çan kulesi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el eb05,Yüz Tabağı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el eb05,Silahsız polisin duruşu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el eb05,Silahlı polisin duruşu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el eb05,Arkadan bilekten kavrama
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el eb05,Baş parmaklar
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el eb05,Baş parmak gösterme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz eb06,Ağzı elle kapatmak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz eb06,Burna dokunma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz eb06,Clinton analizi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz eb06,Gerçek kaşıntı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz eb06,Göz ovuşturma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz eb06,Kulak tutma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz eb06,Kulak tutma — İtalya
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz eb06,Boyun kaşıma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz eb06,Yaka çekme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz eb06,Desmond Morris
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz eb06,Parmaklar ağızda
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz eb06,Başı elle desteklemek
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz eb06,Parmak/ayak tıkırdatma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz eb06,Çeneyi sıvazlama
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz eb06,Alnına tokat
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz eb07,Göz bebeği büyümesi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz eb07,Göz bebeği küçülmesi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz eb07,Eckhard Hess
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz eb07,Revlon kataloğu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz eb07,Kaş kaldırma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz eb07,Tünel görüşü
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz eb07,Yan bakış + çatık kaş
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz eb07,Normal göz kırpma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz eb07,Uzayan göz kırpma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz eb07,Küçümseyerek bakmak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz eb07,Sağa sola kayan gözler
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz eb07,Bakışlardaki güç
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz eb07,NLP: yukarı bakış
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz eb07,NLP: yana bakış
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak eb08,Ayrık bacaklar
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak eb08,Bir Ayak Önde
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak eb08,Çıkışa dönük ayak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak eb08,Makas (kadın)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak eb08,Gerçekten üşüyen kişi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak eb08,Avrupai bacak bacak üstü
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak eb08,Amerikan Dört pozisyonu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak eb08,Karar anında ayaklar
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak eb08,Ayak Bileği Kilidi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak eb08,Ayaklar sandalye altında
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak eb08,Bacak Bükme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak eb08,Bacak bükmeyi çözmek
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak eb08,Paralel bacaklar
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak eb08,İlgi gösteren ayak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak eb08,Erkeğin ilgi paketi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak eb08,TV sunucu istatistiği
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bas eb09,Başı yana eğmek
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb09,Dinlerken güven kazanmak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el eb09,Baş Aşağıda (çene aşağı)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bas eb09,Baş Yukarı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb09,Başı Öne Eğme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb09,Hayali iplik yolma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el eb09,İplik yolana karşı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el eb09,Eller Belde
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el eb09,Kovboy Duruşu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el eb09,Rekabeti Ölçme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol eb09,Hitler fotoğrafı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak eb09,Ayak sandalye kolunda
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb09,Sandalyeye ters oturma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol eb09,Ters oturana karşı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el eb09,Katapult
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb09,Katapult araştırması
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb09,Katapulta karşı (erkek)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb09,Katapulta karşı (kadın)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak eb09,Hazır olma pozisyonu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb09,Yarışmacı pozisyonu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),aynalama eb10,Aynalama nedir?
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),aynalama eb10,Aynalamanın kökeni?
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),aynalama eb10,Esneme (Robert Provine)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),aynalama eb10,Evcil hayvan aynalaması
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),aynalama eb10,Kimler sık aynalar?
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),aynalama eb10,Lider kapıda ve kanepede
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),aynalama eb10,Toplantıda patronun yeri
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),aynalama eb10,Toplantıda taraf okumak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),aynalama eb10,Sunum ekibi taktiği
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),aynalama eb10,Çiftte karar verici kim?
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),aynalama eb10,Aynalama ne kadar sürer?
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne eb11,Kadının sigara tutuşu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne eb11,Erkeğin sigara tutuşu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne eb11,Duman yukarı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne eb11,Duman aşağı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne eb11,Üfleme hızı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne eb11,Puro
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne eb11,Sigarayı erken söndürmek
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne eb11,Gözlük sapını ağza almak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne eb11,Gözlük ve IQ algısı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne eb11,Kalın çerçeve (iş)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne eb11,İnce/çerçevesiz gözlük
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne eb11,Gözlüğün üstünden bakmak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne eb11,Kontak lens
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne eb11,Gözlük kafada
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),nesne eb11,Çanta hangi elde?
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak eb12,Vücut ve ayakların yönü
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak eb12,Açık pozisyon
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak eb12,Kapalı pozisyon
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak eb12,Yaklaşma kuralı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak eb12,Üçüncü kişiyi kabul
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak eb12,Üçüncü kişiyi ret
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak eb12,Ayak işareti
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak eb12,Rahatlatmak için konum
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak eb12,Baskı kurmak için konum
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb13,Flörtün 5 aşaması
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb13,Göz teması aşaması
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb13,Yarım gülümseme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb13,Dokunma aşaması
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb13,Sinyal 1
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb13,Sinyal 2
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb13,Sinyal 3
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb13,Sinyal 4
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb13,Sinyal 5
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb13,Sinyal 6
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb13,Sinyal 7
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb13,Sinyal 8
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb13,Sinyal 9
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb13,Sinyal 10
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb13,Sinyal 11
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb13,Sinyal 12
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb13,Sinyal 13
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb13,Devendra Singh bulgusu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb13,Ruj tercihi (erkekler)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb13,Çanta uzakta
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb13,Kravat hilesi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),sahne eb14,Sapan duruşu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),sahne eb14,Ayaklar masada
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),sahne eb14,Yüksek statü sandalyesi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),sahne eb14,Üçgene alınmamak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),sahne eb14,Başlama duruşu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),sahne eb14,Parmaklar Yelekte
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),sahne eb14,Kol Kavrama
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),sahne eb14,Kitap desteği
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma eb15,Dikdörtgen masa
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma eb15,Liderden uzak oturmak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma eb15,Kare masa
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma eb15,Kare masada ikna taktiği
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma eb15,Ortak noktada buluşma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma eb15,Karşı karşıya oturuş
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma eb15,90 derecelik oturma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma eb15,Bağımsız oturuş
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma eb15,Küsen insanlar
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma eb15,Yuvarlak masa
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma eb15,Yuvarlak masa ne zaman?
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma eb15,Yüze dayalı yumruk
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma eb15,Yumruk baştan beri yüzde
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma eb15,Yan bakış
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),oturma eb15,Pipo ritüeli
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb16,Mikro ifade nedir?
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb16,Mikro ifadenin süresi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb16,Yedi temel duygu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb16,Tek taraflı tek ifade
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb16,Hor görme işaretleri
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb16,Korku: kaşlar
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb16,Korku: göz kapakları
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb16,Korku: dudaklar
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb16,Öfke: kaşlar
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb16,Öfke: gözler ve dudaklar
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb16,Öfke: çene
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb16,Yoğun öfke
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb16,Şaşkınlığın süresi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb16,Şaşkınlık işaretleri
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb16,Tiksinme: burun
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb16,Tiksinme: dudaklar
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb16,Üzüntü: gözler
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb16,Üzüntü: kaşlar
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb16,Üzüntü: dudaklar
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb16,Korku mu şaşkınlık mı?
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb16,Öfke mi üzüntü mü?
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bas eb17,Boyun çukuruna dokunma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bas eb17,Erkeklerin boyun ovması
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bas eb17,Kravat düzeltme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb17,Yanağa/yüze dokunma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb17,Alın ovma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bas eb17,Boyun havalandırma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak eb17,Başka yöne dönen ayak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bacak eb17,Ayakta bacak çaprazlama
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb17,Birbirine doğru eğilme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb17,İsopraxis
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb17,Yayılarak oturma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb18,Kaplumbağa şekli
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kol eb18,Aniden kol kavuşturma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el eb18,Akimbo
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el eb18,Eller başın arkasında
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el eb18,Parmaklar masada açık
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el eb18,Avuçlar aşağı beyan
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),el eb18,Başparmak cebin dışında
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb18,Tırnak yeme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz eb18,Gözleri bloke etme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz eb18,Gözlere kısa dokunuş
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz eb18,Kısa göz kısma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz eb18,Flaş gibi açılan gözler
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),bas eb18,Baş eğme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),goz eb18,Yan gözle bakma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb18,Dudak büzme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb18,Dil ısırma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb19,Sızıntı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb19,Gergin görünme örnekleri
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb19,Kaba olma örnekleri
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb19,Takıntı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb19,Takıntı örnekleri
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb19,Faydalı el hareketi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb19,Devekuşu tekniği
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb19,Moda davranış örnekleri
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb19,Olumlu işaretler
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb19,İyi dinleme işaretleri
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb19,Mülakatta güç düzeni
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb19,Güç oyunu: el sıkışma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb19,Güç oyunu: masada
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb19,Güç oyununa ilk tepki
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb19,Çok yakın durana karşı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb19,Selam almayana karşı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb19,Edilgen yürüyüş
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb19,Saldırgan yürüyüş
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb19,Kaygılı yürüyüş
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb19,Kendini beğenmiş yürüyüş
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb19,Düşünceli yürüyüş
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb19,Etkili yürüyüş
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb20,Marifetname'nin yazarı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb20,Marifetname: orta boy
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb20,Belladonna
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb20,Bedensel eşleşme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb20,İş hayatında eşleşme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb20,Âşık olunca gülümseme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb20,Aşkta titreşen yer
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb20,Kadının toparlanması
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb20,Erkeğin bedeni büyütmesi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb21,Âşık kadının bakışı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb21,Kızaran yanaklar
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb21,Başını eğip yandan bakış
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb21,Avuç içi psikolojisi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb21,Sunumda avuç içi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb21,Aynı anda gülmek
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb21,Takıyla oynamak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb21,Sık göz kırpma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb21,Bileğe dokunma (kadın)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb21,Bir tutam saçla oynamak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb21,İki ayak ucu size dönük
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb21,Mağazada ayak yönü
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb21,Topuğu çıkarıp sallamak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb21,Erkek bakış avı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb21,Erkeğin saç düzeltmesi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb21,Horoz gibi kabarma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb21,Erkeğin sesini düşürmesi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb21,Erkeğin öne eğilmesi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb21,Başparmaklar kemerde
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb22,Fiziksel güç = ?
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb22,Horoz gibi yürümek
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb22,Oturuş tekniği
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb22,Uzun süre öne eğilmek
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb22,Gövde yönü (erkek)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb22,Erkeğin ayak uçları
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb22,Erkekte ayak sallamak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb22,Ayna çalışması
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb22,Yan bakış örnekleri
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb22,Başı eğip kaldırmak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb22,Hoşlanırken eller
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb22,Kadının ayakları (duruş)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb22,Erkekleri etkileyen saç
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb23,Mutluluk için iki süreç
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb23,Spor ve serotonin örneği
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb23,Kural 2: Göz kontağı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb23,Kural 3: Kendi yeriniz
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb23,Kural 4: Düşük omuzlar
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb23,Kural 5: Başla onaylamak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb23,Kural 6: Baş
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb23,Kural 7: Yönelme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb23,Kural 8: Gülümseme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb23,Kural 9: Yüze dokunmak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb23,Kural 10: Gözler
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb23,Kural 11: Tempo
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb23,Kural 12: Kıpırtı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb23,Kural 13: Eller
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb23,Kural 14: İçecek
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb23,Kural 15: Omurga
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb23,Kural 16: Mesafe
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),govde eb23,Kural 17: Aynalama
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb24,Heyecan kaybının kökü
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb24,Heyecan için ortak dil
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb24,Elma örneği
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb24,Vicdan yapma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb24,Yeni hobi + ‘özel zaman’
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb24,Telefon (kitaba göre)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb24,Listeyi okuma kuralı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb25,Yavaş yavaş yaklaşma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb25,Dokunmada asıl ölçüt
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb25,Beden algısı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb25,Kadın başını sallıyorsa
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb25,Erkek başını sallıyorsa
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb25,Samimi gülümseme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb25,Soyut beceri
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb25,Kapıya dönük ayak uçları
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb25,Sık esneme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb26,İlgilenen erkeğin bakışı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb26,Sandalye binicisi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb26,Yerine koyma hareketi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb26,Baş dik ve hareketsiz
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb26,Baş yana eğik
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb26,Baş aşağı eğik
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb26,Eller başın arkasında
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb26,Eller kalçada
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb26,Kovboy duruşu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb26,Bela geliyor (Şekil 16)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb26,Minik boncuk gözler
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb26,Yatak odası gözleri
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb26,Mesafe koyan bakış
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb26,İletişim bakışı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb26,Mahrem bakış
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb26,Gözle dışarıda bırakma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb27,Saç atma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb27,Bilek gösterme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb27,Bacak açma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb27,Kalça yuvarlama
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb27,Kadının yan bakışı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb27,Ruj (kitaba göre)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),kur eb27,Bacak dolama (Şekil 27)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb28,Fizyognomi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb28,physis / gnomon
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb28,Della Porta (1535-1615)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb28,Aristo’nun temel iddiası
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb28,Kare alın (Aristo)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb28,Yumurta kafa (Aristo)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),yuz eb28,Alçak ses tonu (Aristo)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz eb29,Bölümün ana fikri
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz eb29,Oturan yalancı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz eb29,Erkeğin yalan bakışı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz eb29,Kadının yalan bakışı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz eb29,Sağa bakış (kitaba göre)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz eb29,Göz teması (yalanda)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz eb29,Ağzı kapatma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz eb29,Burun üstü kaşıntısı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz eb29,Konu değiştirme testi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz eb29,Gerçek gülüş
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz eb29,Sahte gülüş
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz eb29,Ses tonu (yalanda)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz eb29,Ayaktaki yalancı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz eb29,Gözbebekleri (yalanda)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz eb29,Yalanın fizyolojisi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz eb29,Ek tablo kaynağı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz eb29,Avuçlar iki yana açık
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),elyuz eb29,Göz ucuyla süzüş
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb30,İdeal ses düzeyi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb30,Zekâ sorgulayan ifadeler
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb30,Çincede ‘dinlemek’
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb30,Dostun sırrı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb30,Lisan-ı hâl
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb30,Alay konusu açıldığında
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb30,Gafın deyimsel karşılığı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb30,Gaf yapınca ne yapılır?
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb30,Napolyon anekdotu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb30,Sihirli kelime
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb30,Kime teşekkür edilir?
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb30,Eleştirinin yeri
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb31,Giyimin 3 temel ihtiyacı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb31,5M 1Z
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb31,Yaz / kış renk tercihi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb31,Çiftlerin giyimi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb31,Kravat boyu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb31,Gömlek kolu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb31,Gömlek-ceket renk kuralı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb31,Yardım ziyaretinde giyim
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb31,Parlak taşlı takı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb31,Uzun yüz için küpe/kolye
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb31,‘Takı dükkânı’ hatası
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb31,İdeal makyaj çantası
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb31,Makyaj sırası
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb31,Kilolu için giyim hilesi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb31,Zayıf için giyim hilesi
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb31,Kısa boylu kaçınmalı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb31,Uzun boylu için
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb31,Tayyör
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb31,Tuvalet
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb31,Smokin papyonu
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb31,Frak papyonu ve eldiveni
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb32,Tuz ne zaman eklenir?
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb32,Sunulan yemek
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb32,Yemekte saç/taş çıkarsa
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb32,Masada kol ve dirsek
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb32,Ağız dolu iken
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb32,Kemik ve kılçık
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb32,Servis tabağı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb32,Uzaktaki tuzluk
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb32,Sofrada ses
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb32,Kürdan kuralı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb32,Masada makyaj
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb32,Öksürük/hapşırık nöbeti
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb32,Sofra sohbeti
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb32,Telefonda ilk cümle
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb32,Kitaptaki telefon örneği
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb32,Telefonda yasaklar
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb32,Ahizeye öksürme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb32,Yanlış numara
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb32,Misafir varken telefon
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb32,Araya giren kişiye
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb32,Kapatma sırası (diğer)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb32,Telefon yanında bulundur
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb33,Araçta pencere açmak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb33,Sarı ışığın anlamı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb33,Park ederken
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb33,Kaldırımda yön
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb33,Grupla kaldırımda
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb33,Tükürmek/sümkürmek
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb33,Ofiste gerinme
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb33,Yeri değişen koltuk
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb33,Tatile çıkarken
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb33,Telefonu aktarırken
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb33,Salona varış zamanı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb33,2 kadın 2 erkek oturma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb33,Alkış zamanları
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb33,Restorana giriş-çıkış
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb33,Garsonu çağırmak
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb33,Hesaptaki para
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb33,Bahşiş verilmeyen
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb33,Restoranda şikâyet
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb33,Ayıplı mal (kitaba göre)
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb33,Asansörde duruş
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb33,Piknikte atık
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb34,İmaj nedir?
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb34,Etkili imaj
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb34,Mae West sözü
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb34,Erkekler için bakım
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb34,Kadınlar için bakım
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb34,Omuzdaki kepek
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb34,Koku kuralı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb34,Beden dili kuralının özü
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb34,Kitaptaki 7-38-55
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb34,7-38-55'in kaynağı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb34,7-38-55'in sınırı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb34,Söz-beden çelişince
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb34,Ayna yanılgısı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb34,Heyecan kontrolü
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb34,Toplantıda esnemek
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb34,Gözler kalbin aynasıdır
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb34,Mutlu haber alınca yüz
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb34,Özgüvenli yürüyüş
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb34,Yusuf Has Hacip sözü
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb34,Kişisel yaşam alanı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb34,Yanlışlıkla dokunma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb34,Kola dokunma
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb34,Asansör/bank yakınlığı
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb34,Pozitif yaklaşımın özü
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb34,‘Ne kadar sakarım’ demek
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb34,‘Yapma’ mesajı yerine
+inceleme,kart ön yüzü tek başına bir ad (hatırlama hedefi belirsiz),gorgu eb34,Neşeli vs. sinirli kişi
+inceleme,aynı bölgede aynı ön yüz,el,2 kez: Üç avuç komutu
+inceleme,aynı bölgede aynı ön yüz,el,2 kez: Nazi selamı
+inceleme,aynı bölgede aynı ön yüz,tokalasma,2 kez: Son çare
+inceleme,aynı bölgede aynı ön yüz,tokalasma,2 kez: Sol taraf avantajı
+inceleme,aynı bölgede aynı ön yüz,yuz,2 kez: Endorfin
+inceleme,aynı bölgede aynı ön yüz,yuz,2 kez: Norman Cousins
+inceleme,aynı bölgede aynı ön yüz,el,2 kez: Nierenberg ve Calero
+inceleme,aynı bölgede aynı ön yüz,el,2 kez: Kenetli ellerin yüksekliği
+inceleme,aynı bölgede aynı ön yüz,el,2 kez: Kenetli elleri çözmek
+inceleme,aynı bölgede aynı ön yüz,elyuz,2 kez: Gerçek kaşıntı
+inceleme,aynı bölgede aynı ön yüz,elyuz,2 kez: Kulak tutma
+inceleme,aynı bölgede aynı ön yüz,elyuz,2 kez: Boyun kaşıma
+inceleme,aynı bölgede aynı ön yüz,elyuz,2 kez: Yaka çekme
+inceleme,aynı bölgede aynı ön yüz,goz,2 kez: Göz bebeği büyümesi
+inceleme,aynı bölgede aynı ön yüz,goz,2 kez: Yan bakış + çatık kaş
+inceleme,aynı bölgede aynı ön yüz,goz,2 kez: Normal göz kırpma
+inceleme,aynı bölgede aynı ön yüz,goz,2 kez: NLP: yukarı bakış
+inceleme,aynı bölgede aynı ön yüz,goz,2 kez: NLP: yana bakış
+inceleme,aynı bölgede aynı ön yüz,bacak,2 kez: Paralel bacaklar
+inceleme,aynı bölgede aynı ön yüz,bas,2 kez: Baş eğme
+inceleme,aynı bölgede aynı ön yüz,aynalama,2 kez: Sunum ekibi taktiği
+inceleme,aynı bölgede aynı ön yüz,nesne,2 kez: Duman yukarı
+inceleme,aynı bölgede aynı ön yüz,nesne,2 kez: Duman aşağı
+inceleme,aynı bölgede aynı ön yüz,nesne,2 kez: Puro
+inceleme,aynı bölgede aynı ön yüz,nesne,2 kez: Sigarayı erken söndürmek
+inceleme,aynı bölgede aynı ön yüz,nesne,2 kez: Gözlük ve IQ algısı
+inceleme,aynı bölgede aynı ön yüz,bacak,2 kez: Açık pozisyon
+inceleme,aynı bölgede aynı ön yüz,bacak,2 kez: Kapalı pozisyon
+inceleme,aynı bölgede aynı ön yüz,kur,2 kez: Ruj (kitaba göre)
+inceleme,aynı bölgede aynı ön yüz,kur,2 kez: Devendra Singh bulgusu
+inceleme,aynı bölgede aynı ön yüz,oturma,2 kez: Kare masa
+inceleme,görselde yazı var; cevabı ele verip vermediği gözle kontrol edilmeli,temel|ep003_1_0_0_1000_1000|vvnbg6,"Beden Dili Ses Tonu Söz a,..b...c %10 tal | "
+inceleme,görselde yazı var; cevabı ele verip vermediği gözle kontrol edilmeli,el|ep007_1_0_0_1000_1000|43pwsa,"İlik ** | Fx, ee, | Condelaza Rice > Mana yi» "
+inceleme,görselde yazı var; cevabı ele verip vermediği gözle kontrol edilmeli,el|ep007_2_250_0_1000_560|dzx65i,"©. Ni ri phy abd pial 7 va bes = NR ban aça d =e, i Gs Kk LN \¥ peel wd ee} <4 | “ S 2 N 4 damn "
+inceleme,görselde yazı var; cevabı ele verip vermediği gözle kontrol edilmeli,el|ep009_3_0_0_1000_1000|csqajy,Sew | J 4 Başuğ is Pin zi — Y A | WIME. OCTOBER 9. 1995 Ar kara’ya K rs baskısı = ¢ — 
+inceleme,görselde yazı var; cevabı ele verip vermediği gözle kontrol edilmeli,el|ep101_3_0_0_390_1000|6d5h2p,İL en Ye 4 rinVolk ein Hoes Führe 
+inceleme,görselde yazı var; cevabı ele verip vermediği gözle kontrol edilmeli,el|ep053_4_0_0_1000_1000|1mtpnbw,# > a Ry ie ——— Komal Darvig é mz # LAN [7 Kemal Dervis Rifat Hisarcıklıoğlu 
+inceleme,görselde yazı var; cevabı ele verip vermediği gözle kontrol edilmeli,tokalasma|ep021_3_0_0_1000_1000|1kmrbuf,"YUN // ww N 2588) AEE) rs i— Bayer, | ği g = George Jacques Bush i) Chirac ge Bush 7 Vladimir WERUSSELS Putin İBELGİÜM y ~*~ idi ie > HARE W jeorge uh ves irac "
+inceleme,görselde yazı var; cevabı ele verip vermediği gözle kontrol edilmeli,yuz|ep245_1_0_560_1000_840|gzvdov,> İN Olmaması gereken yerde tebessüm edip gülmeye başlar- Mi ösen slm İz ml ln İz m amel isim a 
+inceleme,görselde yazı var; cevabı ele verip vermediği gözle kontrol edilmeli,kol|ep036_1_0_0_1000_830|1qeqa1v,2 ‘nha “a = nl Maze < & 4 irae ” tt earl? i al 
+inceleme,görselde yazı var; cevabı ele verip vermediği gözle kontrol edilmeli,kol|ep040_4_0_0_1000_1000|az1ks3,— vers” Brow 7 YUNGU Kırca Ali Vİ — Muhtar Rehi — SUKRU | KIZILOT a= OFKI x Çin ‘Vy GÖZE E © on 6 hurrtyet.com tr vt ; Zeyriep Dana; A cözüs 
+inceleme,görselde yazı var; cevabı ele verip vermediği gözle kontrol edilmeli,goz|br158_0_0_1000_1000|1i0uicb,IGHT 83% TASTE 196 € ARING 11% = a) SMELL 3% TOUCH 2% 
+inceleme,görselde yazı var; cevabı ele verip vermediği gözle kontrol edilmeli,alan|br160_0_0_1000_1000|1smzchs,> (11 2 gym | Seema a7 I | ‘is SETRA | PA AN aki | Mi A © 1 mr. TI Şİ BS) ae ae v 3 | ME EEE Z if |! ca aa Bilir 
+inceleme,görselde yazı var; cevabı ele verip vermediği gözle kontrol edilmeli,alan|br162_0_0_1000_1000|4mife9,"< ? y < a\ > © intimate personal social (public zone zone zone Zone 5-18 in. 18—48 in. 4-12 tt. over s2it, "
+inceleme,görselde yazı var; cevabı ele verip vermediği gözle kontrol edilmeli,alan|ep003_2_0_0_1000_1000|1k83xq0,Mahrem Bölge (0.5m) Arkadaş Bölgesi (1.2m) Sosyal Bélge (3.0m) 
+inceleme,görselde yazı var; cevabı ele verip vermediği gözle kontrol edilmeli,govde|br201_0_0_1000_1000|116x64k,i =~ H tinVolk.ein Reich ein Führe 
+inceleme,görselde yazı var; cevabı ele verip vermediği gözle kontrol edilmeli,kur|ep175_1_0_500_1000_1000|1y4ce1x,REARAT AGEN tAKARTAY ANN MBA A ALTE REL 
+inceleme,görselde yazı var; cevabı ele verip vermediği gözle kontrol edilmeli,kur|ep232_1_683_375_920_710|2xz1h5,“e 9 İN ağ NK cali ölem g1 “ği İçen a | Ju ği it f +\tl 
+inceleme,görselde yazı var; cevabı ele verip vermediği gözle kontrol edilmeli,oturma|br284_0_0_1000_1000|uqysr,"ÇA —— ee kaman ammını. kğ 6896 sayi meee —— 40%~- 55% 40% — Sa Are, in ia ZN 5016 404 —, 4 40% —— 28% AA% 28% See "
+inceleme,görselde yazı var; cevabı ele verip vermediği gözle kontrol edilmeli,oturma|br292_0_0_1000_1000|1w6tswt,İON book case glass pattition desk visitor's chair 

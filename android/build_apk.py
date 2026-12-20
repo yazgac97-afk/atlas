@@ -16,7 +16,9 @@ AN = os.path.join(KOK, "android")
 VC = int(sys.argv[1]); CIKTI = os.path.abspath(sys.argv[2])
 VN = open(os.path.join(KOK, "VERSION")).read().strip()
 assert len(VN) == 3, "VERSION 3 karakter olmalı (ör. 1.1)"
-PKG, ETIKET = "com.eray.bedatlasi", "BD Atlası"
+PKG = os.environ.get("APK_PKG", "com.eray.bedatlasi")      # yerel deneme için yan yana kurulan ayrı paket (18 karakter)
+ETIKET = os.environ.get("APK_ETIKET", "BD Atlası")          # 9 karakter (manifestte yerinde değiştirilir)
+assert len(PKG) == 18 and len(ETIKET) == 9, "APK_PKG 18, APK_ETIKET 9 karakter olmalı"
 KS = os.environ.get("KEYSTORE", os.path.join(AN, "imza.jks"))
 SIFRE = os.environ.get("KS_PASS", "")
 ALIAS = os.environ.get("KS_ALIAS", "eray")
