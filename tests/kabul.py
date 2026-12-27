@@ -30,6 +30,13 @@ URL = f'http://127.0.0.1:{srv.server_address[1]}/index.html'
 SEED = """(()=>{let s=20261220;Math.random=()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296}})();"""
 SONUC = []
 
+def tik(p, kim):
+    """1.3: sekmeler Trader Math kabuğunda — görünen kopyaya (kenar çubuğu, alt çubuk ya da üst çubuk) dokunulur."""
+    for sel in (f'#tmside [data-p="{kim}"]', f'#tmbn [data-p="{kim}"]', f'#{kim}'):
+        loc = p.locator(sel)
+        if loc.count() and loc.first.is_visible(): loc.first.click(); return
+    p.click(f'#{kim}')
+
 def kayit(no, ad, ok, olcum, not_=''):
     SONUC.append({'no': no, 'senaryo': ad, 'gecti': bool(ok), 'olcum': olcum, 'not': not_})
     print(('GEÇTİ ' if ok else 'KALDI ') + f'{no} {ad} :: ' + json.dumps(olcum, ensure_ascii=False)[:600])
@@ -103,17 +110,17 @@ with sync_playwright() as pw:
 
     def t02():
         c = baglam(b, 1440, 900, False); p = sayfa(c)
-        p.click('#mO'); p.wait_for_selector('#gb tr.row[data-r="el"]')
+        tik(p, 'mO'); p.wait_for_selector('#gb tr.row[data-r="el"]')
         n_ogren = p.inner_text('#gb tr.row[data-r="el"] .num'); pin = p.text_content('#pins [data-r="el"] text')
-        p.click('#mT'); p.wait_for_timeout(300); n_test = p.inner_text('#gb tr.row[data-r="el"] .num')
-        p.click('#mK'); p.wait_for_timeout(300); n_kart = p.inner_text('#gb tr.row[data-r="el"] .num')
+        tik(p, 'mT'); p.wait_for_timeout(300); n_test = p.inner_text('#gb tr.row[data-r="el"] .num')
+        tik(p, 'mK'); p.wait_for_timeout(300); n_kart = p.inner_text('#gb tr.row[data-r="el"] .num')
         p.evaluate("location.hash='el'"); soru_bekle(p); bt = p.inner_text('#sbT')
         p.locator('#qo .opt').first.click(); p.wait_for_timeout(300)
         id_ = p.evaluate("__atlas.S.ids[0]")
         p.click('#qDers'); p.wait_for_selector('.les h2'); ders_konu = p.inner_text('#sbT'); geri = p.locator('#oGeri').count()
         p.click('#oGeri'); soru_bekle(p); ayni = p.evaluate("__atlas.S.ids[__atlas.S.i]") == id_ and p.evaluate("document.querySelectorAll('#qo .opt[disabled]').length") == 4
         p.evaluate("location.hash='k-el'"); p.wait_for_selector('#fcf'); p.wait_for_timeout(400); kt = p.text_content('#fct')
-        p.evaluate("location.hash=''"); p.click('#mT'); p.wait_for_timeout(300)
+        p.evaluate("location.hash=''"); tik(p, 'mT'); p.wait_for_timeout(300)
         yuz = p.evaluate("(()=>{const s={};for(const id in __atlas.Q)s[id.split('|')[0]]=(s[id.split('|')[0]]||0)+1;return s})()")
         ok = n_ogren == n_test == n_kart == pin == '5' and bt.startswith('5. Eller') and 'Eller' in ders_konu and geri == 1 and ayni and kt.startswith('5. Eller') and list(yuz.keys()) == ['el']
         kayit('02', 'Konu eşleşmesi', ok, {'ogren_no': n_ogren, 'test_no': n_test, 'kart_no': n_kart, 'harita_no': pin, 'test_baslik': bt, 'ilgili_ders': ders_konu, 'soruya_don_dugmesi': geri, 'ayni_soru_cevapli_dondu': ayni, 'kart_konu': kt, 'kayit_konulari': yuz})
@@ -202,7 +209,7 @@ with sync_playwright() as pw:
         yanlis = p.evaluate("(()=>{const S=__atlas.S,id=S.ids[0],q=__atlas.QMAP[id].q;return S.ord[id].findIndex(x=>x!==q.d)})()")
         p.locator('#qo .opt').nth(yanlis).click(); p.wait_for_timeout(300)
         p.click('#qDers'); p.wait_for_selector('.les h2'); p.click('#oGeri'); soru_bekle(p)
-        p.evaluate("location.hash=''"); p.wait_for_timeout(300); p.click('#mT'); p.wait_for_timeout(200)
+        p.evaluate("location.hash=''"); p.wait_for_timeout(300); tik(p, 'mT'); p.wait_for_timeout(200)
         acik1 = p.evaluate("Object.values(__atlas.Q).filter(x=>x.s===0).length")
         p.click('#wrongAll'); soru_bekle(p)
         dogru = p.evaluate("(()=>{const S=__atlas.S,id=S.ids[S.i],q=__atlas.QMAP[id].q;return S.ord[id].indexOf(q.d)})()")
@@ -246,7 +253,7 @@ with sync_playwright() as pw:
     def t09():
         c = baglam(b, 1440, 900, False); p = sayfa(c, 'o-gorgu'); p.wait_for_selector('.mods')
         gt = p.locator('[data-go="gorgu"]').count()
-        p.evaluate("location.hash=''"); p.click('#mT'); p.wait_for_timeout(200)
+        p.evaluate("location.hash=''"); tik(p, 'mT'); p.wait_for_timeout(200)
         satir = p.locator('#gb tr.row[data-r="gorgu"]').count(); bos = p.evaluate("document.getElementById('wrongAll').disabled")
         p.evaluate("location.hash='o-eb30-ts'"); p.wait_for_timeout(1500)
         tum = p.evaluate("(async()=>{await new Promise(r=>setTimeout(r,10));return document.querySelectorAll('#oq .opt').length})()")
@@ -297,7 +304,7 @@ with sync_playwright() as pw:
         # ikinci cihaz: bağımsız deneme, sonra aynı dosyayı iki kez al
         c = baglam(b, 1440, 900, False); p = sayfa(c, 'kol'); soru_bekle(p); p.locator('#qo .opt').first.click(); p.wait_for_timeout(200)
         p.evaluate("location.hash=''"); p.wait_for_timeout(300)
-        p.click('#setBtn'); p.click('#dImp'); p.fill('#dGir', dosya); p.click('#dOn'); p.wait_for_timeout(200); on1 = p.inner_text('#dAlan')
+        tik(p, 'setBtn'); p.click('#dImp'); p.fill('#dGir', dosya); p.click('#dOn'); p.wait_for_timeout(200); on1 = p.inner_text('#dAlan')
         p.click('#dUyg'); p.wait_for_timeout(300)
         gor2 = p.evaluate("Object.keys(__atlas.Q).length"); ev2 = p.evaluate("__atlas.EV.length")
         p.click('#dImp'); p.fill('#dGir', dosya); p.click('#dOn'); p.wait_for_timeout(200); on2 = p.inner_text('#dAlan'); ikinci_kapali = p.evaluate("document.getElementById('dUyg').disabled")
@@ -367,9 +374,9 @@ with sync_playwright() as pw:
           const r=(a,b)=>{const x=L(a),y=L(b);return Math.round((Math.max(x,y)+.05)/(Math.min(x,y)+.05)*100)/100};const g=(sel,p)=>getComputedStyle(document.querySelector(sel))[p];
           const v=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();const hex=h=>{h=h.replace('#','');if(h.length===3)h=h.split('').map(c=>c+c).join('');return `rgb(${parseInt(h.slice(0,2),16)},${parseInt(h.slice(2,4),16)},${parseInt(h.slice(4,6),16)})`};
           return {metin_panel:r(hex(v('--ink')),hex(v('--pan'))),ikincil_hucre:r(hex(v('--mut2')),hex(v('--cell'))),ikincil_panel:r(hex(v('--mut2')),hex(v('--pan'))),vurgu_metin_panel:r(hex(v('--act')),hex(v('--pan'))),dogru_metin:r(hex(v('--bidt')),hex(v('--cell'))),yanlis_metin:r(hex(v('--askt')),hex(v('--cell'))),
-            dugme:r('rgb(255,255,255)',hex(v('--btn'))),dogru_secenek:r('rgb(255,255,255)',hex(v('--bid'))),yanlis_secenek:r('rgb(255,255,255)',hex(v('--ask'))),cizgi_hucre:r(hex(v('--line')),hex(v('--cell'))),denetim_siniri:r(hex(v('--sinir')),hex(v('--cell'))),denetim_siniri_panel:r(hex(v('--sinir')),hex(v('--pan'))),odak_hucre:r(hex(v('--foc')),hex(v('--cell')))}})()"""
+            dugme:r(hex(v('--btnink')),hex(v('--btn'))),dogru_secenek:r('rgb(255,255,255)',hex(v('--bid'))),yanlis_secenek:r('rgb(255,255,255)',hex(v('--ask'))),cizgi_hucre:r(hex(v('--line')),hex(v('--cell'))),denetim_siniri:r(hex(v('--sinir')),hex(v('--cell'))),denetim_siniri_panel:r(hex(v('--sinir')),hex(v('--pan'))),odak_hucre:r(hex(v('--foc')),hex(v('--cell')))}})()"""
         for tema in ['dk', 'lt']:
-            c = baglam(b, 1440, 900, False, depo={'bd_tema': tema}); p = sayfa(c); k = p.evaluate(KON); out['kontrast_' + tema] = k
+            c = baglam(b, 1440, 900, False, depo={'bd_tema': tema, 'bd_tm13': '1'}); p = sayfa(c); k = p.evaluate(KON); out['kontrast_' + tema] = k
             ok &= all(v >= 4.5 for kk, v in k.items() if kk not in ('cizgi_hucre', 'odak_hucre', 'denetim_siniri', 'denetim_siniri_panel')) and k['odak_hucre'] >= 3 and k['denetim_siniri'] >= 3
             if tema == 'lt':
                 p.evaluate("location.hash='el'"); soru_bekle(p); p.screenshot(path=str(GOR / 'sonra_acik_tema_test.png'))
@@ -379,7 +386,7 @@ with sync_playwright() as pw:
         etiketsiz = p.evaluate("[...document.querySelectorAll('button')].filter(b=>b.offsetParent&&!(b.textContent.trim()||b.getAttribute('aria-label'))).length")
         p.keyboard.press('Tab'); p.keyboard.press('Tab'); odak = p.evaluate("(()=>{const e=document.activeElement;const s=getComputedStyle(e);return s.outlineStyle!=='none'&&parseFloat(s.outlineWidth)>=2})()")
         p.evaluate("""(()=>{window.__dt=[];const o=EventTarget.prototype.addEventListener;EventTarget.prototype.addEventListener=function(...a){if(/index\.html/.test(new Error().stack||''))window.__dt.push(this);return o.apply(this,a)}})()""")
-        p.evaluate("location.hash=''"); p.wait_for_timeout(200); p.click('#mT'); p.wait_for_timeout(200)
+        p.evaluate("location.hash=''"); p.wait_for_timeout(200); tik(p, 'mT'); p.wait_for_timeout(200)
         p.evaluate("(()=>{const ids=__atlas.imeta?Object.keys(__atlas.imeta()).filter(id=>id.startsWith('el|')).slice(0,50):[];window.__ids=ids})()")
         p.evaluate("location.hash='el'"); soru_bekle(p)
         t0 = time.time(); gecis = []

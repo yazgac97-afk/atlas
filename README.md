@@ -1,9 +1,9 @@
 # Beden Dili Atlası
 
-Pease'in *Beden Dili* ve *Etkili Beden Dili* kitaplarından bölge bölge **Öğren** dersleri (71 modül, 663 ders, kitabın kendi metniyle; 2.110 modül sonu sorusu), 838 görsel test sorusu, 1.681 aralıklı tekrarlı bilgi kartı, sahne okuma alıştırmaları ve iki kitabı bilen bir AI koç. Arayüz işlem terminali (Spreader) görünümünde; koyu ve açık tema.
+Pease'in *Beden Dili* ve *Etkili Beden Dili* kitaplarından bölge bölge **Öğren** dersleri (71 modül, 663 ders, kitabın kendi metniyle; 2.110 modül sonu sorusu), 838 görsel test sorusu, 1.681 aralıklı tekrarlı bilgi kartı, sahne okuma alıştırmaları ve iki kitabı bilen bir AI koç. Arayüz Trader Math Course düzeninde (koyu kenar çubuğu, koyu üst çubuk, açık içerik; telefonda 5 sekmeli alt çubuk); koyu ve açık tema, istenirse Ayarlar'dan eski Spreader görünümü.
 
 ## Telefona kurmak
-Repo sayfasında sağdaki **Releases** bölümüne gir, en üstteki sürümden `BedenDiliAtlasi.apk` dosyasını indirip aç. Her güncelleme aynı imzayla yapıldığı için eski sürümün üstüne kurulur; ilerlemen, yanlış listelerin ve API anahtarın telefonda kalır.
+Repo sayfasında sağdaki **Releases** bölümüne gir, en üstteki sürümden `BedenDiliAtlasi-<sürüm>.apk` dosyasını indirip aç. Her güncelleme aynı imzayla yapıldığı için eski sürümün üstüne kurulur; ilerlemen, yanlış listelerin ve API anahtarın telefonda kalır.
 
 AI koç uygulamada kendi Anthropic API anahtarınla çalışır (Ayarlar). Claude.ai'deki sayfa sürümünde anahtar gerekmez.
 

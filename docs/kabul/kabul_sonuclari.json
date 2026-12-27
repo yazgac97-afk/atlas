@@ -194,7 +194,7 @@
     }
    },
    "gece_yarisi_gun_farki": 1,
-   "arka_yuz_tarih_etiketi": "Sonraki: yarın · 21 Ara",
+   "arka_yuz_tarih_etiketi": "Sonraki: yarın · 28 Ara",
    "bilmiyordum_sonra_yeniden_konum": 6,
    "geri_al": {
     "ids": true,
@@ -260,8 +260,8 @@
    "cihaz_anahtari_korundu": true,
    "dosyada_anahtar_ya_da_sohbet": false,
    "ikinci_cihaz_benzersiz_soru": "5+1 -> 6",
-   "ilk_onizleme": "Önizleme · 7p2zov8j8 cihazından, 2026-12-20 09:01 (uygulama 1.2, veri sürümü 2)\nEklenecek olay: 1 · zaten var (değişmeyecek): 0\nEski sürümden gelen taban kayıt:",
-   "ayni_dosya_ikinci_kez": "Önizleme · 7p2zov8j8 cihazından, 2026-12-20 09:01 (uygulama 1.2, veri sürümü 2)\n",
+   "ilk_onizleme": "Önizleme · gsc80ghfp cihazından, 2026-12-27 13:18 (uygulama 1.3, veri sürümü 2)\nEklenecek olay: 1 · zaten var (değişmeyecek): 0\nEski sürümden gelen taban kayıt:",
+   "ayni_dosya_ikinci_kez": "Önizleme · gsc80ghfp cihazından, 2026-12-27 13:18 (uygulama 1.3, veri sürümü 2)\n",
    "bozuk_dosya": "Dosya okunamadı (geçerli JSON değil). Hiçbir şey değişmedi.",
    "bozuk_sonrasi_olay_degismedi": true,
    "telefon_anahtari_PCye_gecti": false,
@@ -316,34 +316,34 @@
   "gecti": true,
   "olcum": {
    "kontrast_dk": {
-    "metin_panel": 15.16,
-    "ikincil_hucre": 7.8,
-    "ikincil_panel": 6.38,
-    "vurgu_metin_panel": 9.52,
-    "dogru_metin": 8.41,
-    "yanlis_metin": 7.1,
-    "dugme": 4.6,
-    "dogru_secenek": 4.78,
+    "metin_panel": 12.75,
+    "ikincil_hucre": 5.57,
+    "ikincil_panel": 5.32,
+    "vurgu_metin_panel": 8.16,
+    "dogru_metin": 7.53,
+    "yanlis_metin": 7.33,
+    "dugme": 6.72,
+    "dogru_secenek": 5.25,
     "yanlis_secenek": 5.47,
-    "cizgi_hucre": 1.73,
-    "denetim_siniri": 3.69,
-    "denetim_siniri_panel": 3.02,
-    "odak_hucre": 11.63
+    "cizgi_hucre": 1.45,
+    "denetim_siniri": 3.52,
+    "denetim_siniri_panel": 3.36,
+    "odak_hucre": 9.42
    },
    "kontrast_lt": {
-    "metin_panel": 14.51,
-    "ikincil_hucre": 8.1,
-    "ikincil_panel": 6.81,
-    "vurgu_metin_panel": 5.35,
-    "dogru_metin": 6.29,
-    "yanlis_metin": 6.76,
-    "dugme": 4.88,
-    "dogru_secenek": 4.78,
-    "yanlis_secenek": 5.47,
-    "cizgi_hucre": 3.15,
-    "denetim_siniri": 4.53,
-    "denetim_siniri_panel": 3.8,
-    "odak_hucre": 6.36
+    "metin_panel": 17.39,
+    "ikincil_hucre": 6.31,
+    "ikincil_panel": 6.31,
+    "vurgu_metin_panel": 5.45,
+    "dogru_metin": 6.66,
+    "yanlis_metin": 6.73,
+    "dugme": 6.72,
+    "dogru_secenek": 6.66,
+    "yanlis_secenek": 6.73,
+    "cizgi_hucre": 1.3,
+    "denetim_siniri": 3.38,
+    "denetim_siniri_panel": 3.38,
+    "odak_hucre": 6.66
    },
    "acilista_yuklenen_veri": [
     "kimlik.js"
@@ -354,7 +354,7 @@
    "50_soruda_silinen_dugumlere_eklenen": 50,
    "50_soruda_olay": 50,
    "benzersiz_soru": 50,
-   "soru_gecis_ms_ortanca": 11
+   "soru_gecis_ms_ortanca": 18
   },
   "not": ""
  }

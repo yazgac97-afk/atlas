@@ -1,5 +1,11 @@
 # Değişiklikler
 
+## 1.3 — Trader Math görünümü (1.2'nin tüm yeniliklerini de içerir)
+- Arayüz Trader Math Course düzenine geçti: koyu kenar çubuğu (logo, "Ara veya git… Ctrl K", Öğren · Görsel test · Kartlar · Sahne okuma · Açık yanlışlarım, numaralı Bölgeler listesi, altta Ayarlar ve koyu/açık tema), koyu üst çubuk (konum izi, Aa yazı boyutu, turuncu AI koç düğmesi), açık içerik, Roboto Flex (uygulamaya gömülü, internet gerekmez).
+- Fold / tablet: simge rayı. Telefon: koyu üst çubuk (başlık, ara, Aa, ayarlar) ve 5 sekmeli alt çubuk (Öğren, Test, ortada turuncu AI, Kartlar, Sahne); oturumlarda alt çubuk gizlenir, soru alanı küçülmez.
+- İlk açılışta bir kez açık Trader Math görünümü; koyu tema kenar çubuğundaki düğmeden. Eski Spreader görünümü Ayarlar > Görünüm'den geri açılabilir. İlerleme, yanlışlar, kartlar ve API anahtarı değişmez.
+- PC paketi release sayfasında APK'nın yanında.
+
 ## 1.2 (yerel, yayımlanmadı)
 
 **Doğru ilerleme**

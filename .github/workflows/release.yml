@@ -15,14 +15,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: APK adına sürümü ekle
+        run: cp dist/BedenDiliAtlasi.apk "dist/BedenDiliAtlasi-$(cat dist/SURUM).apk"
+      - name: PC paketini üret
+        run: python3 pc/build_pc.py && ls -la dist/BedenDiliAtlasi-PC-*.zip
       - name: Release oluştur
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           TAG="v$(cat dist/SURUM)"
           if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" dist/BedenDiliAtlasi.apk --clobber
+            gh release upload "$TAG" "dist/BedenDiliAtlasi-$(cat dist/SURUM).apk" dist/BedenDiliAtlasi-PC-*.zip --clobber
           else
-            gh release create "$TAG" dist/BedenDiliAtlasi.apk --title "Beden Dili Atlası $(cat dist/SURUM)" \
-              --notes "Telefonda bu sayfadan BedenDiliAtlasi.apk dosyasını indirip aç. Aynı imzayla güncellendiği için eski sürümün üstüne kurulur, ilerlemen korunur." --latest
+            gh release create "$TAG" "dist/BedenDiliAtlasi-$(cat dist/SURUM).apk" dist/BedenDiliAtlasi-PC-*.zip --title "Beden Dili Atlası $(cat dist/SURUM)" \
+              --notes "Telefonda bu sayfadan BedenDiliAtlasi-<sürüm>.apk dosyasını indirip aç. Bilgisayar: BedenDiliAtlasi-PC zip dosyasını çıkar, Atlas-Baslat.bat ile aç. Aynı imzayla güncellendiği için eski sürümün üstüne kurulur, ilerlemen korunur." --latest
           fi
